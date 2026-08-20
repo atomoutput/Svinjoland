@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#008080">
+  <title>Svinjoland — kompletna trilogija</title>
+  <link rel="icon" href="../../analysis/assets/svinja3/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="desktop-pattern" aria-hidden="true"></div>
+  <div class="desktop-shortcuts" aria-hidden="true">
+    <div class="desktop-shortcut"><span class="shortcut-icon icon-computer"></span><span>Moj računar</span></div>
+    <div class="desktop-shortcut"><span class="shortcut-icon icon-folder"></span><span>Igre</span></div>
+    <div class="desktop-shortcut"><span class="shortcut-icon icon-bin"></span><span>Korpa za otpatke</span></div>
+  </div>
+
+  <div class="app-window">
+    <header class="topbar">
+      <button class="wordmark" id="home-button" type="button" aria-label="Povratak na izbor igre">
+        <img src="../../analysis/assets/svinja3/icon.png" alt="" width="20" height="20">
+        <span id="window-title">Svinjoland — kompletna trilogija</span>
+      </button>
+      <div class="window-controls" aria-hidden="true">
+        <span>_</span><span>□</span><span>×</span>
+      </div>
+    </header>
+    <nav class="menu-bar" aria-label="Glavni meni">
+      <button type="button" id="menu-home"><u>I</u>gra</button>
+      <button type="button"><u>P</u>rikaz</button>
+      <button type="button"><u>P</u>omoć</button>
+    </nav>
+
+    <main>
+      <section id="launcher" class="launcher" aria-labelledby="launcher-title">
+        <div class="hero-copy">
+          <div class="era-stamp">TABA PREDSTAVLJA • 1998—2000</div>
+          <div class="hero-logo" aria-label="Svinjoland">
+            <span>SVINJO</span><span>LAND</span>
+          </div>
+          <h1 id="launcher-title">Kompletna trilogija</h1>
+          <p class="lede">Tri čudne avanture. Jedan prljavi grad. Ponovo sastavljeno na osnovu originalnih DOS igara.</p>
+          <p class="content-note"><strong>Napomena:</strong> originalni tekst i humor sačuvani su bez izmena i mogu sadržati vulgaran ili uvredljiv jezik.</p>
+        </div>
+        <fieldset class="game-picker">
+          <legend>Izaberite igru</legend>
+          <div class="game-grid" id="game-grid"></div>
+        </fieldset>
+      </section>
+
+      <section id="player" class="player" hidden>
+        <aside class="scene-panel">
+          <div class="panel-heading"><span id="game-kicker"></span></div>
+          <div class="scene-image-frame">
+            <img id="scene-image" class="scene-image" alt="" hidden>
+            <div id="scene-placeholder" class="scene-placeholder">
+              <img src="../../analysis/assets/svinja/icon.png" alt="" width="32" height="32">
+              <strong>SVINJOLAND</strong>
+              <small>TEKSTUALNA AVANTURA</small>
+            </div>
+            <div class="scanlines" aria-hidden="true"></div>
+          </div>
+          <p class="art-caption" id="art-caption">PRIKAZ LOKACIJE</p>
+          <div class="location-box">
+            <span>Lokacija:</span>
+            <h1 id="scene-title"></h1>
+            <p class="scene-counter" id="scene-counter"></p>
+          </div>
+          <details class="command-guide" id="command-guide" open>
+            <summary>Moguće komande</summary>
+            <div id="suggestions" class="suggestions"></div>
+          </details>
+          <button id="restart-button" class="secondary-button" type="button">Nova igra</button>
+        </aside>
+
+        <section class="terminal-shell" aria-label="Prozor igre">
+          <div class="terminal-bar">
+            <span class="dos-icon">C:\</span>
+            <strong id="terminal-title">SVINJOLAND</strong>
+            <span class="terminal-mode" id="terminal-mode"></span>
+          </div>
+          <div id="transcript" class="transcript" role="log" aria-live="polite"></div>
+          <form id="input-form" class="input-row" autocomplete="off">
+            <label for="game-input" id="prompt-label">&gt;</label>
+            <input id="game-input" name="command" autocapitalize="characters" spellcheck="false" aria-describedby="input-help">
+            <button type="submit">Unesi</button>
+          </form>
+          <p id="input-help" class="input-help">Ukucajte komandu i pritisnite Enter.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <span id="status-text">Spremno</span>
+      <span>Originalne igre: TABA</span>
+      <span>Rekonstrukcija iz originalnih EXE fajlova</span>
+    </footer>
+  </div>
+
+  <div class="taskbar" aria-hidden="true">
+    <div class="start-button"><span class="windows-mark">▰</span> Start</div>
+    <div class="task-divider"></div>
+    <div class="task-button"><img src="../../analysis/assets/svinja3/icon.png" alt="" width="18" height="18"> Svinjoland</div>
+    <div class="tray"><span class="tray-speaker">◖))</span><time id="clock">00:00</time></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

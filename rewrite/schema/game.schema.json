@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://svinjoland.local/schema/game.schema.json",
+  "title": "Svinjoland recovered game data",
+  "type": "object",
+  "required": ["format_version", "game_id", "title", "interaction_model", "source", "accounting"],
+  "properties": {
+    "format_version": { "const": 1 },
+    "game_id": { "enum": ["svinja", "svinja2", "svinja3"] },
+    "title": { "type": "string", "minLength": 1 },
+    "interaction_model": { "enum": ["numbered_choice", "command_parser"] },
+    "source": {
+      "type": "object",
+      "required": ["original_executable", "original_executable_sha256", "analyzed_image_sha256"],
+      "properties": {
+        "original_executable": { "type": "string", "minLength": 1 },
+        "original_executable_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "analyzed_image_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "comparator": { "type": "string" },
+        "comparison_count": { "type": "integer", "minimum": 0 },
+        "choice_comparison_count": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": true
+    },
+    "accounting": { "type": "object" }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "interaction_model": { "const": "numbered_choice" } },
+        "required": ["interaction_model"]
+      },
+      "then": {
+        "required": ["start_node", "nodes"],
+        "properties": {
+          "start_node": { "$ref": "#/$defs/id" },
+          "nodes": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/choiceNode" }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "interaction_model": { "const": "command_parser" } },
+        "required": ["interaction_model"]
+      },
+      "then": {
+        "required": ["input_normalization_for_rewrite", "scenes", "non_scene_comparisons"],
+        "properties": {
+          "input_normalization_for_rewrite": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "scenes": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/scene" }
+          },
+          "non_scene_comparisons": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/comparison" }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "offset": { "type": ["string", "null"], "pattern": "^0x[0-9a-f]{4,}$" },
+    "comparison": {
+      "type": "object",
+      "required": ["comparison_offset", "target_offset"],
+      "properties": {
+        "text": { "type": "string" },
+        "comparison_offset": { "$ref": "#/$defs/offset" },
+        "target_offset": { "$ref": "#/$defs/offset" },
+        "kind": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "choiceNode": {
+      "type": "object",
+      "required": ["id", "comparison_offsets", "prompt_evidence", "options"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "comparison_offsets": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/offset" }
+        },
+        "prompt_evidence": { "type": "array", "items": { "type": "string" } },
+        "art": { "type": ["string", "null"] },
+        "art_provenance": { "type": ["string", "null"] },
+        "options": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["value", "label", "target_offset", "outcome", "narrative", "next_node"],
+            "properties": {
+              "value": { "type": "integer", "minimum": 1, "maximum": 3 },
+              "label": { "type": "string" },
+              "target_offset": { "$ref": "#/$defs/offset" },
+              "outcome": { "enum": ["continue", "game_over", "ending"] },
+              "narrative": { "type": "array", "items": { "type": "string" } },
+              "next_node": { "anyOf": [{ "$ref": "#/$defs/id" }, { "type": "null" }] },
+              "sequence_art": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "required": ["id", "label", "entry_offset", "dispatch_range", "entry_literals", "control_comparisons", "duplicate_aliases", "actions"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "type": "string" },
+        "entry_offset": { "$ref": "#/$defs/offset" },
+        "dispatch_range": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "$ref": "#/$defs/offset" }
+        },
+        "art": { "type": ["string", "null"] },
+        "art_provenance": { "type": ["string", "null"] },
+        "entry_literals": { "type": "array", "items": { "type": "string" } },
+        "control_comparisons": { "type": "array", "items": { "$ref": "#/$defs/comparison" } },
+        "duplicate_aliases": { "type": "array", "items": { "type": "string" } },
+        "duplicate_alias_semantics": { "type": ["string", "null"] },
+        "actions": { "type": "array", "items": { "$ref": "#/$defs/action" } }
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": ["id", "aliases", "comparison_offsets", "target_offset", "behavior", "reachable_scenes", "nested_input_comparisons", "sequence_art", "evidence_literals", "display_literals", "confidence", "shadowed_aliases"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "aliases": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "comparison_offsets": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/offset" } },
+        "target_offset": { "$ref": "#/$defs/offset" },
+        "block_end_offset": { "$ref": "#/$defs/offset" },
+        "behavior": {
+          "enum": ["stay", "transition", "restart", "quit", "nested_interaction", "game_over_interaction", "ending", "conditional", "terminal_or_unresolved"]
+        },
+        "reachable_scenes": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "nested_input_comparisons": { "type": "array", "items": { "$ref": "#/$defs/comparison" } },
+        "sequence_art": { "type": "array", "items": { "type": "string" } },
+        "evidence_literals": { "type": "array", "items": { "type": "string" } },
+        "display_literals": { "type": "array", "items": { "type": "string" } },
+        "confidence": { "enum": ["exact_dispatch", "unresolved_dispatch"] },
+        "shadowed_aliases": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,3570 @@
+{
+  "format_version": 1,
+  "game_id": "svinja3",
+  "title": "Svinjoland 3 — Svinja Forever",
+  "interaction_model": "command_parser",
+  "input_normalization_for_rewrite": [
+    "trim",
+    "uppercase",
+    "collapse_internal_whitespace"
+  ],
+  "source": {
+    "original_executable": "Svinja3/Svinja3.exe",
+    "original_executable_sha256": "4cbd4842becae5f9577e27ae3a14581e8bc113c66c93fc561abe370667bd14bf",
+    "analyzed_image_sha256": "ee4b73edce502e6ff1ed45bafd18561ea373f25a1d0186bd0021e705a4aad1f2",
+    "comparator": "0x71d, 0x2530",
+    "comparison_count": 309
+  },
+  "scenes": [
+    {
+      "id": "bedroom",
+      "label": "Bedroom",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x1012",
+      "dispatch_range": [
+        "0x10cf",
+        "0x13f4"
+      ],
+      "art": "SOBA.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "SOBA.DAT",
+        "> "
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x10cf"
+          ],
+          "target_offset": "0x0c8a",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0de2",
+          "nested_input_comparisons": [
+            {
+              "text": "",
+              "comparison_offset": "0x0d1d",
+              "target_offset": "0x0c8a"
+            },
+            {
+              "text": "KABADAHIJA",
+              "comparison_offset": "0x0d3c",
+              "target_offset": "0x6705"
+            }
+          ],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x10ee",
+            "0x110d"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "ISPITAJ PENTIUM",
+            "ISPITAJ KOMPJUTER"
+          ],
+          "comparison_offsets": [
+            "0x112c",
+            "0x114b"
+          ],
+          "target_offset": "0x13fc",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x148a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "NajmasTniji PENTIUM ikada napravljen... 300 KILOherca sa                        ",
+            "najboljom grafickom kartom : GUUDUU 2.                                          ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "NajmasTniji PENTIUM ikada napravljen... 300 KILOherca sa                        ",
+            "najboljom grafickom kartom : GUUDUU 2.                                          ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "UKLJUCI PENTIUM",
+            "UKLJUCI KOMPJUTER",
+            "UPALI PENTIUM",
+            "UPALI KOMPJUTER"
+          ],
+          "comparison_offsets": [
+            "0x116a",
+            "0x1189",
+            "0x11a8",
+            "0x11c7"
+          ],
+          "target_offset": "0x14a8",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x1544",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Bzzzzzzzzzzzz. Tik-Tik-Tik, PIIIIIP...                                          ",
+            "SVINJOSOFT (r) GROK 95... LOjADING...                                           ",
+            "PIIIIIiiiiiiiiiiiiuuuu. Pu jebem mu majku,... Blokir'o se...                    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Bzzzzzzzzzzzz. Tik-Tik-Tik, PIIIIIP...                                          ",
+            "SVINJOSOFT (r) GROK 95... LOjADING...                                           ",
+            "PIIIIIiiiiiiiiiiiiuuuu. Pu jebem mu majku,... Blokir'o se...                    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "ISPITAJ KREVET"
+          ],
+          "comparison_offsets": [
+            "0x11e6"
+          ],
+          "target_offset": "0x1562",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x15f0",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Lep, fin, MASTAN!!! Drveni krevet sa nekoliko puknutih                          ",
+            "daski...                                                                        ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Lep, fin, MASTAN!!! Drveni krevet sa nekoliko puknutih                          ",
+            "daski...                                                                        ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "POGLEDAJ ISPOD KREVETA"
+          ],
+          "comparison_offsets": [
+            "0x1205"
+          ],
+          "target_offset": "0x160e",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x16b0",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "CESTITAMO!!! Nasli ste PRASINU... Ne, cekaj... I jos jednog                     ",
+            "mrtvog pacova... (Odakle li je on dosao???) , To jest, niste                    ",
+            "NISTA nasli...                                                                  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "CESTITAMO!!! Nasli ste PRASINU... Ne, cekaj... I jos jednog                     ",
+            "mrtvog pacova... (Odakle li je on dosao???) , To jest, niste                    ",
+            "NISTA nasli...                                                                  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_07",
+          "aliases": [
+            "POGLEDAJ ISPOD JASTUKA"
+          ],
+          "comparison_offsets": [
+            "0x1224"
+          ],
+          "target_offset": "0x16ce",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x175c",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Wow... Nasao si omot od cokoladice SVINJKERS... Ali posto ti ne                 ",
+            "treba baciJo si ga...                                                           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Wow... Nasao si omot od cokoladice SVINJKERS... Ali posto ti ne                 ",
+            "treba baciJo si ga...                                                           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_08",
+          "aliases": [
+            "ISPITAJ RADNI STO",
+            "ISPITAJ STO"
+          ],
+          "comparison_offsets": [
+            "0x1243",
+            "0x1262"
+          ],
+          "target_offset": "0x177a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x1808",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Radni sto sa DVE fijoke u sredini... (Upgrade-ovo si onaj stari)...             ",
+            "I na njemu stoji tvoj kompjuter...                                              ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Radni sto sa DVE fijoke u sredini... (Upgrade-ovo si onaj stari)...             ",
+            "I na njemu stoji tvoj kompjuter...                                              ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_09",
+          "aliases": [
+            "OTVORI FIOKU",
+            "OTVORI FIJOKU"
+          ],
+          "comparison_offsets": [
+            "0x1281",
+            "0x12a0"
+          ],
+          "target_offset": "0x1826",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x18a6",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Koju? LEVU ili DESNU... Ovde imas dve fiJoke debilu... :)                       ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Koju? LEVU ili DESNU... Ovde imas dve fiJoke debilu... :)                       ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_10",
+          "aliases": [
+            "OTVORI DESNU FIJOKU",
+            "OTVORI DESNU",
+            "OTVORI DESNU FIOKU"
+          ],
+          "comparison_offsets": [
+            "0x12bf",
+            "0x12de",
+            "0x12fd"
+          ],
+          "target_offset": "0x18c4",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x1944",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Zakljucana je... A kljuc si naravno izgubio (ili progutao)...                   ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Zakljucana je... A kljuc si naravno izgubio (ili progutao)...                   ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_11",
+          "aliases": [
+            "OTVORI LEVU FIJOKU",
+            "OTVORI LEVU",
+            "OTVORI LEVU FIOKU"
+          ],
+          "comparison_offsets": [
+            "0x131c",
+            "0x133b",
+            "0x135a"
+          ],
+          "target_offset": "0x1962",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x19fe",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "OtvoriJo si fiJoku i u njoj vidis tvoje usrane gace,                            ",
+            "izmascenu majIcu, ubudjale carape i ostale nepotrebne                           ",
+            "stvari... (drzis odecu u fijoci, sramota)... ;)                                 ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "OtvoriJo si fiJoku i u njoj vidis tvoje usrane gace,                            ",
+            "izmascenu majIcu, ubudjale carape i ostale nepotrebne                           ",
+            "stvari... (drzis odecu u fijoci, sramota)... ;)                                 ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_12",
+          "aliases": [
+            "OTVORI VRATA"
+          ],
+          "comparison_offsets": [
+            "0x1379"
+          ],
+          "target_offset": "0x1c20",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "landing"
+          ],
+          "block_end_offset": "0x1f1f",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_13",
+          "aliases": [
+            "ISPITAJ VRATA"
+          ],
+          "comparison_offsets": [
+            "0x1398"
+          ],
+          "target_offset": "0x1ac8",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x1b56",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Drvena vrata sa malo bolesnom kvakom... Ali ipak RADE!!!                        ",
+            "Sto je najvaznije...                                                            ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Drvena vrata sa malo bolesnom kvakom... Ali ipak RADE!!!                        ",
+            "Sto je najvaznije...                                                            ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_14",
+          "aliases": [
+            "ISPITAJ ORMAN"
+          ],
+          "comparison_offsets": [
+            "0x13b7"
+          ],
+          "target_offset": "0x1b74",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x1c02",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "soba.dat",
+            "Malo velik i drven... U njemu drzis svakakve gluposti...                        ",
+            "Ali, beskorisne...                                                              ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Malo velik i drven... U njemu drzis svakakve gluposti...                        ",
+            "Ali, beskorisne...                                                              ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_15",
+          "aliases": [
+            "OTVORI ORMAN"
+          ],
+          "comparison_offsets": [
+            "0x13d6"
+          ],
+          "target_offset": "0x6cc7",
+          "behavior": "game_over_interaction",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6d0c",
+          "nested_input_comparisons": [],
+          "sequence_art": [
+            "GOVER.DAT"
+          ],
+          "evidence_literals": [
+            " \\GOVER.DAT",
+            "L10 T120 DDDDGDDCDCDD",
+            "D",
+            "d",
+            "N",
+            "n"
+          ],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "label": "Apartment landing and lift",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x1c20",
+      "dispatch_range": [
+        "0x1ccb",
+        "0x1f1f"
+      ],
+      "art": "OUTSAJD.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "OUTSAJD.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x1ccb"
+          ],
+          "target_offset": "0x0c8a",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0de2",
+          "nested_input_comparisons": [
+            {
+              "text": "",
+              "comparison_offset": "0x0d1d",
+              "target_offset": "0x0c8a"
+            },
+            {
+              "text": "KABADAHIJA",
+              "comparison_offset": "0x0d3c",
+              "target_offset": "0x6705"
+            }
+          ],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "IZLAZ",
+            "KRAJ"
+          ],
+          "comparison_offsets": [
+            "0x1cea",
+            "0x1d09"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "OTVORI VRATA"
+          ],
+          "comparison_offsets": [
+            "0x1d28"
+          ],
+          "target_offset": "0x1f1f",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "landing"
+          ],
+          "block_end_offset": "0x1fbc",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "outsajd.dat",
+            "Izvin'te... A koja vrata??? Ovde imas i LEVA i DESNA... :8)                     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Izvin'te... A koja vrata??? Ovde imas i LEVA i DESNA... :8)                     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "OTVORI LEVA VRATA",
+            "OTVORI LEVA",
+            "VRATI SE",
+            "VRATI SE ODAKLE SI DOSAO"
+          ],
+          "comparison_offsets": [
+            "0x1d47",
+            "0x1d66",
+            "0x1d85",
+            "0x1da4"
+          ],
+          "target_offset": "0x1fda",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x1ff0",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "OTVORI DESNA VRATA",
+            "OTVORI DESNA",
+            "OTVORI KOMSIJINA VRATA"
+          ],
+          "comparison_offsets": [
+            "0x1dc3",
+            "0x1de2",
+            "0x1e01"
+          ],
+          "target_offset": "0x1ff0",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "neighbor_room"
+          ],
+          "block_end_offset": "0x21d5",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "OTVORI LIFT",
+            "OTVORI LJIFTA",
+            "UDJI U LIFT",
+            "UDJI U LJIFTA"
+          ],
+          "comparison_offsets": [
+            "0x1e20",
+            "0x1e3f",
+            "0x1e5e",
+            "0x1e7d"
+          ],
+          "target_offset": "0x24be",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "building_front"
+          ],
+          "block_end_offset": "0x26e9",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_07",
+          "aliases": [
+            "ISPITAJ LIFT"
+          ],
+          "comparison_offsets": [
+            "0x1e9c"
+          ],
+          "target_offset": "0x639a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "landing"
+          ],
+          "block_end_offset": "0x6436",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\outsajd.dat",
+            "Klasican... Radi na ugalj :)... VEOMA mastan i prljav, ali                      ",
+            "ipak... RADI!!!                                                                 ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Klasican... Radi na ugalj :)... VEOMA mastan i prljav, ali                      ",
+            "ipak... RADI!!!                                                                 ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_08",
+          "aliases": [
+            "ISPITAJ VRATA",
+            "ISPITAJ LEVA VRATA",
+            "ISPITAJ DESNA VRATA"
+          ],
+          "comparison_offsets": [
+            "0x1ebb",
+            "0x1eda",
+            "0x1ef9"
+          ],
+          "target_offset": "0x6454",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "landing"
+          ],
+          "block_end_offset": "0x64f0",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\outsajd.dat",
+            "Sva vrata su ovde ista... Jadna, masTna , drvena i budjava...                   ",
+            "Neka su cak i polomljena... Malcice :)                                          ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Sva vrata su ovde ista... Jadna, masTna , drvena i budjava...                   ",
+            "Neka su cak i polomljena... Malcice :)                                          ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "neighbor_room",
+      "label": "Neighbour's room",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x1ff0",
+      "dispatch_range": [
+        "0x2098",
+        "0x21d5"
+      ],
+      "art": "KOSMIJA.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "KOSMIJA.DAT",
+        "> "
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x2098"
+          ],
+          "target_offset": "0x0c8a",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0de2",
+          "nested_input_comparisons": [
+            {
+              "text": "",
+              "comparison_offset": "0x0d1d",
+              "target_offset": "0x0c8a"
+            },
+            {
+              "text": "KABADAHIJA",
+              "comparison_offset": "0x0d3c",
+              "target_offset": "0x6705"
+            }
+          ],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x20b7",
+            "0x20d6"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "VRATI SE ODAKLE SI DOSAO",
+            "VRATI SE",
+            "OTVORI VRATA"
+          ],
+          "comparison_offsets": [
+            "0x20f5",
+            "0x2114",
+            "0x2133"
+          ],
+          "target_offset": "0x1c20",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "landing"
+          ],
+          "block_end_offset": "0x1f1f",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "ISPITAJ KREVET"
+          ],
+          "comparison_offsets": [
+            "0x2152"
+          ],
+          "target_offset": "0x21d5",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "neighbor_room"
+          ],
+          "block_end_offset": "0x2272",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "KOSMIJA.DAT",
+            "Na njemu imas masti kol'ko 'oces... I mnoooogo smrdi... Ovde nemas              ",
+            "nista bitno sto bi ti pomoglo u igri...                                         ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Na njemu imas masti kol'ko 'oces... I mnoooogo smrdi... Ovde nemas              ",
+            "nista bitno sto bi ti pomoglo u igri...                                         ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "ISPITAJ ORMAN",
+            "OTVORI ORMAN"
+          ],
+          "comparison_offsets": [
+            "0x2171",
+            "0x2190"
+          ],
+          "target_offset": "0x2290",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "neighbor_room"
+          ],
+          "block_end_offset": "0x232c",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "KOSMIJA.DAT",
+            "Cestitamo!!! Nasli ste JOS MASTI... U ormanu stoje svakakve gluposti            ",
+            "(nepotrebne) tipa: ubudjale zvake, masne carape, porno casopisi , onda...       ",
+            "PORNO CASOPISI??? Pa to je ono sto mi trazimo... Ali, jeb'ga... Nije taj :(     ",
+            "PRES ENI KI..."
+          ],
+          "display_literals": [
+            "Cestitamo!!! Nasli ste JOS MASTI... U ormanu stoje svakakve gluposti            ",
+            "(nepotrebne) tipa: ubudjale zvake, masne carape, porno casopisi , onda...       ",
+            "PORNO CASOPISI??? Pa to je ono sto mi trazimo... Ali, jeb'ga... Nije taj :(     ",
+            "PRES ENI KI..."
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "POGLEDAJ ISPOD KREVETA"
+          ],
+          "comparison_offsets": [
+            "0x21af"
+          ],
+          "target_offset": "0x234a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "neighbor_room"
+          ],
+          "block_end_offset": "0x23e6",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "KOSMIJA.DAT",
+            "Samo mast i prasina... I koja puknuta daska... Eto, kad das svinji da           ",
+            "spava na krevetu :)                                                             ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Samo mast i prasina... I koja puknuta daska... Eto, kad das svinji da           ",
+            "spava na krevetu :)                                                             ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "building_front",
+      "label": "Building exterior",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x24be",
+      "dispatch_range": [
+        "0x2569",
+        "0x26e9"
+      ],
+      "art": "ZGRADA.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "zgrada.dat"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "IDI NA ISTOK",
+            "ISTOK"
+          ],
+          "comparison_offsets": [
+            "0x2569",
+            "0x25c6"
+          ],
+          "target_offset": "0x5cf0",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "container"
+          ],
+          "block_end_offset": "0x5eb9",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "IDI NA ZAPAD",
+            "ZAPAD"
+          ],
+          "comparison_offsets": [
+            "0x2588",
+            "0x25e5"
+          ],
+          "target_offset": "0x26e9",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "street"
+          ],
+          "block_end_offset": "0x26ee",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "IDI NA SEVER",
+            "SEVER",
+            "VRATI SE",
+            "VRATI SE ODAKLE SI DOSAO"
+          ],
+          "comparison_offsets": [
+            "0x25a7",
+            "0x2604",
+            "0x2642",
+            "0x2661"
+          ],
+          "target_offset": "0x612a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "building_front"
+          ],
+          "block_end_offset": "0x61dc",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\ZGRADA.DAT",
+            "UPS!!! Lift se sjebao... Ali posto su ovo napravili neki debili u ovoj zgradi   ",
+            "ne postoje stepenice, tako da neces moci da se vratis u svoj stan dok majstor   ",
+            "Sima ne dodje da ga popravi. ALI NA SVU SRECU, sve si poneo sa sobom!           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "UPS!!! Lift se sjebao... Ali posto su ovo napravili neki debili u ovoj zgradi   ",
+            "ne postoje stepenice, tako da neces moci da se vratis u svoj stan dok majstor   ",
+            "Sima ne dodje da ga popravi. ALI NA SVU SRECU, sve si poneo sa sobom!           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "POGLEDAJ OKO SEBE"
+          ],
+          "comparison_offsets": [
+            "0x2623"
+          ],
+          "target_offset": "0x61fa",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "building_front"
+          ],
+          "block_end_offset": "0x62ac",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\ZGRADA.DAT",
+            "Ovde vidis svoju zgradu... Ovde jedino sto mozes da uradis jeste da ides na     ",
+            "ZAPAD , ISTOK ili SEVER.                                                        ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Ovde vidis svoju zgradu... Ovde jedino sto mozes da uradis jeste da ides na     ",
+            "ZAPAD , ISTOK ili SEVER.                                                        ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x2680",
+            "0x269f"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x26be"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "label": "Street",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x26ee",
+      "dispatch_range": [
+        "0x2799",
+        "0x2914"
+      ],
+      "art": "STR.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "STR.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "ISPITAJ VRATA",
+            "OTVORI VRATA"
+          ],
+          "comparison_offsets": [
+            "0x2799",
+            "0x27f6"
+          ],
+          "target_offset": "0x2914",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "street"
+          ],
+          "block_end_offset": "0x29c6",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "STR.DAT",
+            "Mala, ruzna, drvena vrata... Zakljucana su odavno. Ali, gledajuci okolo saznao  ",
+            "si da ti nista odavde ne treba. Bolje bi bilo da nastavis svoju avanturu... :)  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Mala, ruzna, drvena vrata... Zakljucana su odavno. Ali, gledajuci okolo saznao  ",
+            "si da ti nista odavde ne treba. Bolje bi bilo da nastavis svoju avanturu... :)  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "ISPITAJ PROZOR",
+            "OTVORI PROZOR"
+          ],
+          "comparison_offsets": [
+            "0x27b8",
+            "0x2815"
+          ],
+          "target_offset": "0x29e4",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "street"
+          ],
+          "block_end_offset": "0x2a96",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "STR.DAT",
+            "Prljav i masTan prozor... Tu nemas nista posebno... Gledajuci kroz prozor vidis ",
+            "napustenu radnju. U njoj vidis takodje i ostatke svakakvih sranja kao sto su:   ",
+            "2 litre SVINJALKA, 1 kutija SVINJKERSA, itd. Odavde ti NISTA nije potrebno...   ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Prljav i masTan prozor... Tu nemas nista posebno... Gledajuci kroz prozor vidis ",
+            "napustenu radnju. U njoj vidis takodje i ostatke svakakvih sranja kao sto su:   ",
+            "2 litre SVINJALKA, 1 kutija SVINJKERSA, itd. Odavde ti NISTA nije potrebno...   ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "POGLEDAJ OKO SEBE"
+          ],
+          "comparison_offsets": [
+            "0x27d7"
+          ],
+          "target_offset": "0x2ab4",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "street"
+          ],
+          "block_end_offset": "0x2b66",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "STR.DAT",
+            "Ovde vidis prodavnicu koja je odavno napustena... Takodje vidis i dva prozora   ",
+            "od koje nemas nikakve vajde, ali ne bi bilo lose da ih ispitas :)               ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Ovde vidis prodavnicu koja je odavno napustena... Takodje vidis i dva prozora   ",
+            "od koje nemas nikakve vajde, ali ne bi bilo lose da ih ispitas :)               ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "ISTOK",
+            "IDI NA ISTOK"
+          ],
+          "comparison_offsets": [
+            "0x2834",
+            "0x2853"
+          ],
+          "target_offset": "0x24be",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "building_front"
+          ],
+          "block_end_offset": "0x26e9",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "JUG",
+            "IDI NA JUG"
+          ],
+          "comparison_offsets": [
+            "0x2872",
+            "0x2891"
+          ],
+          "target_offset": "0x2c54",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x2f34",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "IZLAZ",
+            "KRAJ"
+          ],
+          "comparison_offsets": [
+            "0x28b0",
+            "0x28cf"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_07",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x28ee"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "park",
+      "label": "Svinjoland park",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x2c54",
+      "dispatch_range": [
+        "0x2cff",
+        "0x2f34"
+      ],
+      "art": "PAAK.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "PAAK.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "IZLAZ",
+            "KRAJ"
+          ],
+          "comparison_offsets": [
+            "0x2cff",
+            "0x2d1e"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x2d3d"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "ISPITAJ KLUPU",
+            "POGLEDAJ KLUPU"
+          ],
+          "comparison_offsets": [
+            "0x2d5c",
+            "0x2e54"
+          ],
+          "target_offset": "0x2f34",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x2fe6",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK.DAT",
+            "Ruzna, drvena i narocito MASTNA klupa. Ne vidis NA njoj nista posebno sto bi ti ",
+            "mozda pomoglo u tvojoj BOLESNOJ AVANTURI. Ali, ipak, nikad se ne zna :)         ",
+            "PRES ENI KI..."
+          ],
+          "display_literals": [
+            "Ruzna, drvena i narocito MASTNA klupa. Ne vidis NA njoj nista posebno sto bi ti ",
+            "mozda pomoglo u tvojoj BOLESNOJ AVANTURI. Ali, ipak, nikad se ne zna :)         ",
+            "PRES ENI KI..."
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "POGLEDAJ ISPOD KLUPE"
+          ],
+          "comparison_offsets": [
+            "0x2d7b"
+          ],
+          "target_offset": "0x3004",
+          "behavior": "nested_interaction",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x31d8",
+          "nested_input_comparisons": [
+            {
+              "text": "19799",
+              "comparison_offset": "0x30db",
+              "target_offset": "0x31f6"
+            },
+            {
+              "text": "",
+              "comparison_offset": "0x30fa",
+              "target_offset": "0x3004"
+            }
+          ],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK.DAT",
+            "Ispod klupe si nasao malu metalnu kutiju koja je zakljucana sa sifrom... A, sada",
+            "je red na tebe da kazes koja je sifra... So, let's roll:                        ",
+            "SIFRA : ",
+            "19799",
+            "Nope... Nije tacno... Udri malo glavom... Seti se , tj. provali :) , nije valjda",
+            "da je toliko teska... JUST USE MAST :)                                          ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Ispod klupe si nasao malu metalnu kutiju koja je zakljucana sa sifrom... A, sada",
+            "je red na tebe da kazes koja je sifra... So, let's roll:                        ",
+            "SIFRA : ",
+            "Nope... Nije tacno... Udri malo glavom... Seti se , tj. provali :) , nije valjda",
+            "da je toliko teska... JUST USE MAST :)                                          ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "POGLEDAJ DRVO",
+            "ISPITAJ DRVO",
+            "ISPITAJ DRVECE",
+            "POGLEDAJ DRVECE"
+          ],
+          "comparison_offsets": [
+            "0x2d9a",
+            "0x2db9",
+            "0x2dd8",
+            "0x2df7"
+          ],
+          "target_offset": "0x32c6",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x3378",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK.DAT",
+            "Nis'a posebno... Malo, budjavo drvece... I vidis kako SVEZA pisacka od nekog    ",
+            "kerceta curi tu i pretvara se u mast (sta kao ne moze,a?). Ovde nemas nista...  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Nis'a posebno... Malo, budjavo drvece... I vidis kako SVEZA pisacka od nekog    ",
+            "kerceta curi tu i pretvara se u mast (sta kao ne moze,a?). Ovde nemas nista...  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "ISPITAJ CVECE",
+            "POGLEDAJ CVECE"
+          ],
+          "comparison_offsets": [
+            "0x2e16",
+            "0x2e35"
+          ],
+          "target_offset": "0x3396",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x3448",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK.DAT",
+            "Izmasceno malo, prgavo, DEBILNO cvece... Tu ne vidis nista posebno. Izgleda da  ",
+            "ovde neces naci nista korisno... Ali, nema veze... IDEMO DALJE :)               ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Izmasceno malo, prgavo, DEBILNO cvece... Tu ne vidis nista posebno. Izgleda da  ",
+            "ovde neces naci nista korisno... Ali, nema veze... IDEMO DALJE :)               ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_07",
+          "aliases": [
+            "POGLEDAJ ZNAK",
+            "ISPITAJ ZNAK"
+          ],
+          "comparison_offsets": [
+            "0x2e73",
+            "0x2e92"
+          ],
+          "target_offset": "0x3466",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x3518",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK.DAT",
+            "Ne razumem te... Mora da si se negde zajeb'o... Sigurno ne pises VELIKIM slovima",
+            "ili ti nije nesto u redu sa mozgom pa pises kojekakve BALJEZGARIJE :)           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Ne razumem te... Mora da si se negde zajeb'o... Sigurno ne pises VELIKIM slovima",
+            "ili ti nije nesto u redu sa mozgom pa pises kojekakve BALJEZGARIJE :)           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_08",
+          "aliases": [
+            "SEVER",
+            "IDI NA SEVER"
+          ],
+          "comparison_offsets": [
+            "0x2eb1",
+            "0x2ed0"
+          ],
+          "target_offset": "0x26e9",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "street"
+          ],
+          "block_end_offset": "0x26ee",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_09",
+          "aliases": [
+            "ZAPAD",
+            "IDI NA ZAPAD"
+          ],
+          "comparison_offsets": [
+            "0x2eef",
+            "0x2f0e"
+          ],
+          "target_offset": "0x3536",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "bridge"
+          ],
+          "block_end_offset": "0x377b",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "label": "Park bridge",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x3536",
+      "dispatch_range": [
+        "0x35e1",
+        "0x377b"
+      ],
+      "art": "PAAK2.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "PAAK2.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x35e1",
+            "0x3600"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x361f"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "ISTOK",
+            "IDI NA ISTOK"
+          ],
+          "comparison_offsets": [
+            "0x363e",
+            "0x365d"
+          ],
+          "target_offset": "0x2c54",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "park"
+          ],
+          "block_end_offset": "0x2f34",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "IDI NA ZAPAD",
+            "ZAPAD"
+          ],
+          "comparison_offsets": [
+            "0x367c",
+            "0x369b"
+          ],
+          "target_offset": "0x39b8",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x3c98",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "ISPITAJ MOST",
+            "POGLEDAJ MOST"
+          ],
+          "comparison_offsets": [
+            "0x36ba",
+            "0x36d9"
+          ],
+          "target_offset": "0x377b",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bridge"
+          ],
+          "block_end_offset": "0x3826",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK2.DAT",
+            "Most koji spaja drugi deo SVINJOLAND-a. Na njemu imas COOL natpis koji glasi:   ",
+            "TECNO KATASTROFA RULEZ. Inace na njemu ne vidis nista posebno... Osim sto je    ",
+            "malcice MASTAN :)                                                               ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Most koji spaja drugi deo SVINJOLAND-a. Na njemu imas COOL natpis koji glasi:   ",
+            "TECNO KATASTROFA RULEZ. Inace na njemu ne vidis nista posebno... Osim sto je    ",
+            "malcice MASTAN :)                                                               ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "ISPITAJ VODU",
+            "POGLEDAJ VODU",
+            "ISPITAJ REKU",
+            "POGLEDAJ REKU"
+          ],
+          "comparison_offsets": [
+            "0x36f8",
+            "0x3717",
+            "0x3736",
+            "0x3755"
+          ],
+          "target_offset": "0x3844",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bridge"
+          ],
+          "block_end_offset": "0x38e0",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            "PAAK2.DAT",
+            "Predivna, MASTNA, voda... Tu vidis kako prolaze razni otpaTci i sve ono sto lepo",
+            "SMRDI! Vidis kako prolaze govna, mast, mrtve svinje (sram ih bilo) itd.itd.     ",
+            "Nema sta nema... Ali, steta sto ti nista od ovoga nije potrebno (valjda...) :)  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Predivna, MASTNA, voda... Tu vidis kako prolaze razni otpaTci i sve ono sto lepo",
+            "SMRDI! Vidis kako prolaze govna, mast, mrtve svinje (sram ih bilo) itd.itd.     ",
+            "Nema sta nema... Ali, steta sto ti nista od ovoga nije potrebno (valjda...) :)  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "cafe_exterior",
+      "label": "Cafe exterior",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x39b8",
+      "dispatch_range": [
+        "0x3a63",
+        "0x3c98"
+      ],
+      "art": "CAFE.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        " \\CAFE.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x3a63"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "IZLAZ",
+            "KRAJ"
+          ],
+          "comparison_offsets": [
+            "0x3a82",
+            "0x3aa1"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "ISPITAJ BAR",
+            "POGLEDAJ BAR",
+            "ISPITAJ CAFE",
+            "POGLEDAJ CAFE"
+          ],
+          "comparison_offsets": [
+            "0x3ac0",
+            "0x3adf",
+            "0x3afe",
+            "0x3b1d"
+          ],
+          "target_offset": "0x3c98",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x3d5c",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\CAFE.DAT",
+            "Cafe Bar - SVINJOMIR... Jedan od NAJMASTNIJIH barova u kraju... Ali steta sto   ",
+            "na ulazu imas cuvara... Ali, nadam se da ces naci nacina da ga zajebes, jer ipak",
+            "ti si ",
+            ", zar ne? :)                                                    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Cafe Bar - SVINJOMIR... Jedan od NAJMASTNIJIH barova u kraju... Ali steta sto   ",
+            "na ulazu imas cuvara... Ali, nadam se da ces naci nacina da ga zajebes, jer ipak",
+            "ti si ",
+            ", zar ne? :)                                                    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "SEVER",
+            "IDI NA SEVER",
+            "UDJI U BAR",
+            "UDJI U CAFE"
+          ],
+          "comparison_offsets": [
+            "0x3b3c",
+            "0x3b5b",
+            "0x3b7a",
+            "0x3b99"
+          ],
+          "target_offset": "0x40ba",
+          "behavior": "nested_interaction",
+          "reachable_scenes": [
+            "bar",
+            "bedroom",
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x4214",
+          "nested_input_comparisons": [
+            {
+              "text": "",
+              "comparison_offset": "0x4191",
+              "target_offset": "0x40ba"
+            },
+            {
+              "text": "1",
+              "comparison_offset": "0x41b0",
+              "target_offset": "0x4214"
+            },
+            {
+              "text": "2",
+              "comparison_offset": "0x41cf",
+              "target_offset": "0x42fa"
+            },
+            {
+              "text": "3",
+              "comparison_offset": "0x41ee",
+              "target_offset": "0x45e2"
+            }
+          ],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\CAFE.DAT",
+            "CUVAR : Sta 'oces mali?                                                         ",
+            "<1> - Da ti jebem kevu | <2> Da udjem u Cafe | <3> - Nista, nista...",
+            "Izbor Br. = ",
+            "1",
+            "2",
+            "3"
+          ],
+          "display_literals": [
+            "CUVAR : Sta 'oces mali?                                                         ",
+            "<1> - Da ti jebem kevu | <2> Da udjem u Cafe | <3> - Nista, nista...",
+            "Izbor Br. = "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "POGLEDAJ KROZ PROZOR",
+            "ISPITAJ PROZOR"
+          ],
+          "comparison_offsets": [
+            "0x3bb8",
+            "0x3c15"
+          ],
+          "target_offset": "0x3d7a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x3e2c",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\CAFE.DAT",
+            "E jeb'ga... Prozor je zamracen, ali ipak skoro da nesto mozes da vidis... Tu je ",
+            "samo (koliko vidis) barmen... Izgleda da je nema gostiju u ovo vreme... Ali to  ",
+            "nama i odgovara... :>                                                           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "E jeb'ga... Prozor je zamracen, ali ipak skoro da nesto mozes da vidis... Tu je ",
+            "samo (koliko vidis) barmen... Izgleda da je nema gostiju u ovo vreme... Ali to  ",
+            "nama i odgovara... :>                                                           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "ISTOK",
+            "IDI NA ISTOK"
+          ],
+          "comparison_offsets": [
+            "0x3bd7",
+            "0x3bf6"
+          ],
+          "target_offset": "0x3536",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "bridge"
+          ],
+          "block_end_offset": "0x377b",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_07",
+          "aliases": [
+            "ISPITAJ VRATA",
+            "POGLEDAJ VRATA"
+          ],
+          "comparison_offsets": [
+            "0x3c34",
+            "0x3c72"
+          ],
+          "target_offset": "0x3e4a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x3efc",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\CAFE.DAT",
+            "Vrata su kao i sva ostala u ovom bolesnom gradu... Budjava, drvena, IZMASCENA i ",
+            "pomalo debilna. Kod njih stoji cuvar Cafe-a. Hmmmz... Ne bi bilo lose da udjemo ",
+            "unutra... Naravno, ako nas ovaj debil pusti :)                                  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Vrata su kao i sva ostala u ovom bolesnom gradu... Budjava, drvena, IZMASCENA i ",
+            "pomalo debilna. Kod njih stoji cuvar Cafe-a. Hmmmz... Ne bi bilo lose da udjemo ",
+            "unutra... Naravno, ako nas ovaj debil pusti :)                                  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_08",
+          "aliases": [
+            "POGLEDAJ OKO SEBE"
+          ],
+          "comparison_offsets": [
+            "0x3c53"
+          ],
+          "target_offset": "0x3f1a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x3fcc",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\CAFE.DAT",
+            "Stojis ispred Cafe-a SVINJOMIR. To ti je jedan od najMASTNIJIH barova u ovom    ",
+            "bolesnom gradu. Takodje na ISTOKU je ulazak u SVINJOLAND park, a na zapadu (tamo",
+            "gde ti ne mozes da ides) jeste put za aerodrom. Tamo znas, kada treba ici :)    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Stojis ispred Cafe-a SVINJOMIR. To ti je jedan od najMASTNIJIH barova u ovom    ",
+            "bolesnom gradu. Takodje na ISTOKU je ulazak u SVINJOLAND park, a na zapadu (tamo",
+            "gde ti ne mozes da ides) jeste put za aerodrom. Tamo znas, kada treba ici :)    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "label": "Cafe/bar interior",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x46d2",
+      "dispatch_range": [
+        "0x477d",
+        "0x4b83"
+      ],
+      "art": "BAA.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        " \\BAA.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x477d",
+            "0x479c"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x47bb"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "POGLEDAJ OKO SEBE"
+          ],
+          "comparison_offsets": [
+            "0x47da"
+          ],
+          "target_offset": "0x4b83",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x4c36",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\BAA.DAT",
+            "Usao si u SVINJOMIR Cafe. Odavde vidis : SANK, BARMENA, FLASE, MUVE, STOLOVE,   ",
+            "itd. Na JUGU ti je izlaz iz Cafe-a, a na ZAPADU je WC. Inace ne primecujes nista",
+            "posebno u vezi ovog Cafe-a... Osim da su zidovi MASTNI :)                       ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Usao si u SVINJOMIR Cafe. Odavde vidis : SANK, BARMENA, FLASE, MUVE, STOLOVE,   ",
+            "itd. Na JUGU ti je izlaz iz Cafe-a, a na ZAPADU je WC. Inace ne primecujes nista",
+            "posebno u vezi ovog Cafe-a... Osim da su zidovi MASTNI :)                       ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "ZAPAD",
+            "IDI NA ZAPAD",
+            "IDI U WC",
+            "UDJI U WC"
+          ],
+          "comparison_offsets": [
+            "0x47f9",
+            "0x4818",
+            "0x4837",
+            "0x4856"
+          ],
+          "target_offset": "0x5475",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "toilet"
+          ],
+          "block_end_offset": "0x547a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "PRICAJ SA BARMENOM",
+            "POPRICAJ SA BARMENOM",
+            "IDI ZA SANK",
+            "IDI NA SANK",
+            "IDI ZA SHANK",
+            "IDI NA SHANK"
+          ],
+          "comparison_offsets": [
+            "0x4875",
+            "0x4894",
+            "0x48b3",
+            "0x48d2",
+            "0x48f1",
+            "0x4910"
+          ],
+          "target_offset": "0x5064",
+          "behavior": "nested_interaction",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x51be",
+          "nested_input_comparisons": [
+            {
+              "text": "",
+              "comparison_offset": "0x513b",
+              "target_offset": "0x5064"
+            },
+            {
+              "text": "1",
+              "comparison_offset": "0x515a",
+              "target_offset": "0x51be"
+            },
+            {
+              "text": "2",
+              "comparison_offset": "0x5179",
+              "target_offset": "0x52a4"
+            },
+            {
+              "text": "3",
+              "comparison_offset": "0x5198",
+              "target_offset": "0x538a"
+            }
+          ],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\BAA.DAT",
+            "Dosao si za sank i rekao Barmenu:                                               ",
+            "<1> - Yo, brate... S'a ima? | <2> - Daj mi malo PIVE! | <3> - Kako pos'a?       ",
+            "Izbor Br. ",
+            "1",
+            "2",
+            "3"
+          ],
+          "display_literals": [
+            "Dosao si za sank i rekao Barmenu:                                               ",
+            "<1> - Yo, brate... S'a ima? | <2> - Daj mi malo PIVE! | <3> - Kako pos'a?       ",
+            "Izbor Br. "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "ISPITAJ SHANK",
+            "POGLEDAJ SHANK",
+            "ISPITAJ SANK",
+            "POGLEDAJ SANK"
+          ],
+          "comparison_offsets": [
+            "0x492f",
+            "0x494e",
+            "0x496d",
+            "0x498c"
+          ],
+          "target_offset": "0x4c54",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x4d06",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\BAA.DAT",
+            "Nista posebno... Na sanku vidis barmena... Ne bi bilo lose da POPRICAS sa njim. ",
+            "Nikad se ne zna... Mozda ima nesto pametno da ti kaze... :>                     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Nista posebno... Na sanku vidis barmena... Ne bi bilo lose da POPRICAS sa njim. ",
+            "Nikad se ne zna... Mozda ima nesto pametno da ti kaze... :>                     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_07",
+          "aliases": [
+            "IDI NA JUG",
+            "JUG",
+            "IZADJI NAPOLJE",
+            "VRATI SE ODAKLE SI DOSAO",
+            "IZADJI IZ BARA"
+          ],
+          "comparison_offsets": [
+            "0x49ab",
+            "0x49ca",
+            "0x49e9",
+            "0x4a08",
+            "0x4a27"
+          ],
+          "target_offset": "0x39b8",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "cafe_exterior"
+          ],
+          "block_end_offset": "0x3c98",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_08",
+          "aliases": [
+            "ISPITAJ FLASE",
+            "POGLEDAJ FLASE",
+            "ISPITAJ FLASU",
+            "POGLEDAJ FLASU"
+          ],
+          "comparison_offsets": [
+            "0x4a46",
+            "0x4a65",
+            "0x4a84",
+            "0x4aa3"
+          ],
+          "target_offset": "0x4df4",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x4ea6",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\BAA.DAT",
+            "Vidis jednu bocu SVINJSKIJA i jednu bocu CHIVAS ORMAN... Obe su skoro prazne,   ",
+            "ali posto ti nisi alkoholicar, ove flase ti ne trebaju... :)                    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Vidis jednu bocu SVINJSKIJA i jednu bocu CHIVAS ORMAN... Obe su skoro prazne,   ",
+            "ali posto ti nisi alkoholicar, ove flase ti ne trebaju... :)                    ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_09",
+          "aliases": [
+            "POGLEDAJ MUVE",
+            "ISPITAJ MUVE"
+          ],
+          "comparison_offsets": [
+            "0x4ac2",
+            "0x4ae1"
+          ],
+          "target_offset": "0x4d24",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x4dd6",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\BAA.DAT",
+            "Mali, budjavi SKRNDELJI lete naokolo i sisaju MAST sa stolova... Kod njih ne    ",
+            "vidis nista posebno... A, sta uostalom i treba da vidis??? :)                   ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Mali, budjavi SKRNDELJI lete naokolo i sisaju MAST sa stolova... Kod njih ne    ",
+            "vidis nista posebno... A, sta uostalom i treba da vidis??? :)                   ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_10",
+          "aliases": [
+            "ISPITAJ STO",
+            "POGLEDAJ STO",
+            "ISPITAJ STOLOVE",
+            "POGLEDAJ STOLOVE"
+          ],
+          "comparison_offsets": [
+            "0x4b00",
+            "0x4b1f",
+            "0x4b3e",
+            "0x4b5d"
+          ],
+          "target_offset": "0x4ec4",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x4f76",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\BAA.DAT",
+            "Na njima vidis skoro prazne FLASE i po koju MUVU kako oblece oko stola trazeci  ",
+            "MAST... Stolovi nisu nista posebno : mali, drveni, skoro i da su polomljeni i   ",
+            "da ti ne pricam vise... Ovde ne vidis nista korisno sto bi ti pomoglo... :(     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Na njima vidis skoro prazne FLASE i po koju MUVU kako oblece oko stola trazeci  ",
+            "MAST... Stolovi nisu nista posebno : mali, drveni, skoro i da su polomljeni i   ",
+            "da ti ne pricam vise... Ovde ne vidis nista korisno sto bi ti pomoglo... :(     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "toilet",
+      "label": "Cafe toilet",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x547a",
+      "dispatch_range": [
+        "0x5525",
+        "0x573b"
+      ],
+      "art": "WECE.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        "WECE.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x5525",
+            "0x5544"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x5563"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "OTVORI VRATA",
+            "OTVORI KLONJARU"
+          ],
+          "comparison_offsets": [
+            "0x5582",
+            "0x55a1"
+          ],
+          "target_offset": "0x573b",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "toilet"
+          ],
+          "block_end_offset": "0x5804",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\WECE.DAT",
+            "IMBECIL : Awo, bwe... Pufti me da kenjam, njam, njam, njam...                   ",
+            "Kakav moron... Bolje da ga ostavimo ovde da se usmrdi :)                        ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "IMBECIL : Awo, bwe... Pufti me da kenjam, njam, njam, njam...                   ",
+            "Kakav moron... Bolje da ga ostavimo ovde da se usmrdi :)                        ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "ISPITAJ WC",
+            "POGLEDAJ OKO SEBE",
+            "POGLEDAJ WC"
+          ],
+          "comparison_offsets": [
+            "0x55c0",
+            "0x55df",
+            "0x55fe"
+          ],
+          "target_offset": "0x5822",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "toilet"
+          ],
+          "block_end_offset": "0x58d4",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\WECE.DAT",
+            "Mali i SMRDLJIV! Gledajuci WC vidis nekog slepca koji kenja i vidis jednu praznu",
+            "WC solju na kojoj NESTO stoji... Hmmmz... Sta bi to moglo da bude??? Najbolje bi",
+            "bilo da ispitaj solju... ;>                                                     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Mali i SMRDLJIV! Gledajuci WC vidis nekog slepca koji kenja i vidis jednu praznu",
+            "WC solju na kojoj NESTO stoji... Hmmmz... Sta bi to moglo da bude??? Najbolje bi",
+            "bilo da ispitaj solju... ;>                                                     ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "ISTOK",
+            "IDI NA ISTOK",
+            "IZADJI NAPOLJE",
+            "VRATI SE ODAKLE SI DOSAO",
+            "VRATI SE"
+          ],
+          "comparison_offsets": [
+            "0x561d",
+            "0x563c",
+            "0x565b",
+            "0x567a",
+            "0x5699"
+          ],
+          "target_offset": "0x46cd",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "bar"
+          ],
+          "block_end_offset": "0x46d2",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_06",
+          "aliases": [
+            "ISPITAJ SOLJU",
+            "POGLEDAJ SOLJU",
+            "ISPITAJ WC SOLJU",
+            "POGLEDAJ WC SOLJU"
+          ],
+          "comparison_offsets": [
+            "0x56b8",
+            "0x56d7",
+            "0x56f6",
+            "0x5715"
+          ],
+          "target_offset": "0x59c2",
+          "behavior": "ending",
+          "reachable_scenes": [],
+          "block_end_offset": "0x5a74",
+          "nested_input_comparisons": [],
+          "sequence_art": [
+            "KR1.DAT",
+            "KR2.DAT",
+            "KR3.DAT",
+            "KR4.DAT",
+            "KR5.DAT",
+            "credits/01-credits.png",
+            "credits/02-created-by.png",
+            "credits/03-programmed-by.png",
+            "credits/04-scenario-by.png",
+            "credits/05-graphics-by.png",
+            "credits/06-names.png",
+            "credits/07-thanks.png"
+          ],
+          "evidence_literals": [
+            " \\WECE.DAT",
+            "Priblizio si se WC solji, a ono : PORNO CASOPISI KOJE JE TVOJ IMBECILNI, DEBELI ",
+            "KOMSIJA OSTAVIjO (mast da mu dusu prosti)!!! USPEO SI! Nasao si konacno ono sta ",
+            "si trazio. Sa casopisima si krenuo direktno na aerodrom! Cestitamo!!!           ",
+            "PRES ENI KI...                                                                  ",
+            " \\KR1.DAT",
+            "mb",
+            "t255",
+            "o2 c1 d4 f4 e4 d4 g2 g2 g4 a4 e4 f4 d2 d2 d4 f4 e4 d4 c4 o3 c4 o2 b4 a4 g4 f4 e4 d4 c1",
+            "d4 f4 e4 d4 g2 g2 g4 a4 e4 f4 d2 d2 d4 f4 e4 d4 c4 g4 d4 e4 c2 p2",
+            " \\KR2.DAT",
+            " \\KR3.DAT",
+            " \\KR4.DAT",
+            " \\KR5.DAT",
+            "CD\\",
+            "CD SVINJA3",
+            "ren Credits.dat Credits.exe",
+            "Credits.exe",
+            "ren Credits.exe Credits.dat"
+          ],
+          "display_literals": [
+            "Priblizio si se WC solji, a ono : PORNO CASOPISI KOJE JE TVOJ IMBECILNI, DEBELI ",
+            "KOMSIJA OSTAVIjO (mast da mu dusu prosti)!!! USPEO SI! Nasao si konacno ono sta ",
+            "si trazio. Sa casopisima si krenuo direktno na aerodrom! Cestitamo!!!           ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    },
+    {
+      "id": "container",
+      "label": "Container area",
+      "label_confidence": "inferred_from_original_text_and_art",
+      "entry_offset": "0x5cf0",
+      "dispatch_range": [
+        "0x5d9b",
+        "0x5eb9"
+      ],
+      "art": "KONT.DAT",
+      "art_provenance": "recovered_from_original_game",
+      "entry_literals": [
+        " \\KONT.DAT"
+      ],
+      "control_comparisons": [],
+      "duplicate_aliases": [],
+      "duplicate_alias_semantics": null,
+      "actions": [
+        {
+          "id": "action_01",
+          "aliases": [
+            "ISPITAJ KONTENJER"
+          ],
+          "comparison_offsets": [
+            "0x5d9b"
+          ],
+          "target_offset": "0x5eb9",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "container"
+          ],
+          "block_end_offset": "0x5f6c",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\KONT.DAT",
+            "Svuda curi mast i govna. Muve zuje oko kontenjera i jedino ovde sto vidis je    ",
+            "jeste nepotrebno smece, koje ti ne treba... I takodje kada si prilazio ovamo    ",
+            "video si da ti se nesto zakacilo na patiku... Ne bi bilo lose da je ispitas :)  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Svuda curi mast i govna. Muve zuje oko kontenjera i jedino ovde sto vidis je    ",
+            "jeste nepotrebno smece, koje ti ne treba... I takodje kada si prilazio ovamo    ",
+            "video si da ti se nesto zakacilo na patiku... Ne bi bilo lose da je ispitas :)  ",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_02",
+          "aliases": [
+            "VRATI SE ODAKLE SI DOSAO",
+            "VRATI SE",
+            "ZAPAD",
+            "IDI NA ZAPAD"
+          ],
+          "comparison_offsets": [
+            "0x5dba",
+            "0x5dd9",
+            "0x5df8",
+            "0x5e36"
+          ],
+          "target_offset": "0x24be",
+          "behavior": "transition",
+          "reachable_scenes": [
+            "building_front"
+          ],
+          "block_end_offset": "0x26e9",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_03",
+          "aliases": [
+            "ISPITAJ PATIKU"
+          ],
+          "comparison_offsets": [
+            "0x5e17"
+          ],
+          "target_offset": "0x5f8a",
+          "behavior": "stay",
+          "reachable_scenes": [
+            "container"
+          ],
+          "block_end_offset": "0x603c",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [
+            " \\KONT.DAT",
+            "Mali papiric viri iz onog govneta u koje si ugazio... Ocistio si patiku (nekako)",
+            "i izvukao papiric na kome pise : 19799. Posto si zapamtio broj (nadam se) bacio ",
+            "si papiric negde u kontenjer... Hmmmmz, za sta li je ovaj broj???",
+            "PRES ENI KI...                                                                  "
+          ],
+          "display_literals": [
+            "Mali papiric viri iz onog govneta u koje si ugazio... Ocistio si patiku (nekako)",
+            "i izvukao papiric na kome pise : 19799. Posto si zapamtio broj (nadam se) bacio ",
+            "si papiric negde u kontenjer... Hmmmmz, za sta li je ovaj broj???",
+            "PRES ENI KI...                                                                  "
+          ],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_04",
+          "aliases": [
+            "KRAJ",
+            "IZLAZ"
+          ],
+          "comparison_offsets": [
+            "0x5e55",
+            "0x5e74"
+          ],
+          "target_offset": "0x65cd",
+          "behavior": "quit",
+          "reachable_scenes": [],
+          "block_end_offset": "0x6692",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        },
+        {
+          "id": "action_05",
+          "aliases": [
+            "RESTART"
+          ],
+          "comparison_offsets": [
+            "0x5e93"
+          ],
+          "target_offset": "0x0bea",
+          "behavior": "restart",
+          "reachable_scenes": [
+            "bedroom"
+          ],
+          "block_end_offset": "0x0c8a",
+          "nested_input_comparisons": [],
+          "sequence_art": [],
+          "evidence_literals": [],
+          "display_literals": [],
+          "confidence": "exact_dispatch",
+          "shadowed_aliases": []
+        }
+      ]
+    }
+  ],
+  "non_scene_comparisons": [
+    {
+      "text": "",
+      "comparison_offset": "0x018d",
+      "target_offset": "0x019b",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "GIF87a",
+      "comparison_offset": "0x02ab",
+      "target_offset": "0x02be",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": ",",
+      "comparison_offset": "0x0511",
+      "target_offset": "0x053c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0a3f",
+      "target_offset": "0x07ca",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0a64",
+      "target_offset": "0x0a72",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0ba3",
+      "target_offset": "0x0b98",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0bdf",
+      "target_offset": "0x0bd4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0d1d",
+      "target_offset": "0x0c8a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "KABADAHIJA",
+      "comparison_offset": "0x0d3c",
+      "target_offset": "0x6705",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0ded",
+      "target_offset": "0x0de2",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x0ecf",
+      "target_offset": "0x0ec4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1007",
+      "target_offset": "0x0ffc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x10b0",
+      "target_offset": "0x1012",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1495",
+      "target_offset": "0x148a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x154f",
+      "target_offset": "0x1544",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x15fb",
+      "target_offset": "0x15f0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x16bb",
+      "target_offset": "0x16b0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1767",
+      "target_offset": "0x175c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1813",
+      "target_offset": "0x1808",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x18b1",
+      "target_offset": "0x18a6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x194f",
+      "target_offset": "0x1944",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1a09",
+      "target_offset": "0x19fe",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1ab5",
+      "target_offset": "0x1aaa",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1b61",
+      "target_offset": "0x1b56",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1c0d",
+      "target_offset": "0x1c02",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1cac",
+      "target_offset": "0x1c20",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x1fc7",
+      "target_offset": "0x1fbc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2079",
+      "target_offset": "0x1ff0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x227d",
+      "target_offset": "0x2272",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2337",
+      "target_offset": "0x232c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x23f1",
+      "target_offset": "0x23e6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x24ab",
+      "target_offset": "0x24a0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x254a",
+      "target_offset": "0x24be",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x277a",
+      "target_offset": "0x26e9",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x29d1",
+      "target_offset": "0x29c6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2aa1",
+      "target_offset": "0x2a96",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2b71",
+      "target_offset": "0x2b66",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2c41",
+      "target_offset": "0x2c36",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2ce0",
+      "target_offset": "0x2c54",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x2ff1",
+      "target_offset": "0x2fe6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "19799",
+      "comparison_offset": "0x30db",
+      "target_offset": "0x31f6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x30fa",
+      "target_offset": "0x3004",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x31e3",
+      "target_offset": "0x31d8",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x32b3",
+      "target_offset": "0x32a8",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3383",
+      "target_offset": "0x3378",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3453",
+      "target_offset": "0x3448",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3523",
+      "target_offset": "0x3518",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x35c2",
+      "target_offset": "0x3536",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3831",
+      "target_offset": "0x3826",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x38eb",
+      "target_offset": "0x38e0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x39a5",
+      "target_offset": "0x399a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3a44",
+      "target_offset": "0x39b8",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3d67",
+      "target_offset": "0x3d5c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3e37",
+      "target_offset": "0x3e2c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3f07",
+      "target_offset": "0x3efc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x3fd7",
+      "target_offset": "0x3fcc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x40a7",
+      "target_offset": "0x409c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x4191",
+      "target_offset": "0x40ba",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "1",
+      "comparison_offset": "0x41b0",
+      "target_offset": "0x4214",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "2",
+      "comparison_offset": "0x41cf",
+      "target_offset": "0x42fa",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "3",
+      "comparison_offset": "0x41ee",
+      "target_offset": "0x45e2",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x42e7",
+      "target_offset": "0x42dc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x43d1",
+      "target_offset": "0x42fa",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "DACETEMIKIWONAMAMAKA",
+      "comparison_offset": "0x43f0",
+      "target_offset": "0x44fc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x44e9",
+      "target_offset": "0x44de",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x45cf",
+      "target_offset": "0x45c4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x46b5",
+      "target_offset": "0x46aa",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x475e",
+      "target_offset": "0x46cd",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x4c41",
+      "target_offset": "0x4c36",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x4d11",
+      "target_offset": "0x4d06",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x4de1",
+      "target_offset": "0x4dd6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x4eb1",
+      "target_offset": "0x4ea6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x4f81",
+      "target_offset": "0x4f76",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5051",
+      "target_offset": "0x5046",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x513b",
+      "target_offset": "0x5064",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "1",
+      "comparison_offset": "0x515a",
+      "target_offset": "0x51be",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "2",
+      "comparison_offset": "0x5179",
+      "target_offset": "0x52a4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "3",
+      "comparison_offset": "0x5198",
+      "target_offset": "0x538a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5291",
+      "target_offset": "0x5286",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5377",
+      "target_offset": "0x536c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x545d",
+      "target_offset": "0x5452",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5506",
+      "target_offset": "0x5475",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x580f",
+      "target_offset": "0x5804",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x58df",
+      "target_offset": "0x58d4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x59af",
+      "target_offset": "0x59a4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5a7f",
+      "target_offset": "0x5a74",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5b49",
+      "target_offset": "0x5b3e",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5b85",
+      "target_offset": "0x5b7a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5bc1",
+      "target_offset": "0x5bb6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5bfd",
+      "target_offset": "0x5bf2",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5c39",
+      "target_offset": "0x5c2e",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5d7c",
+      "target_offset": "0x5cf0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x5f77",
+      "target_offset": "0x5f6c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6047",
+      "target_offset": "0x603c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6117",
+      "target_offset": "0x610c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x61e7",
+      "target_offset": "0x61dc",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x62b7",
+      "target_offset": "0x62ac",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6387",
+      "target_offset": "0x637c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6441",
+      "target_offset": "0x6436",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x64fb",
+      "target_offset": "0x64f0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x65b5",
+      "target_offset": "0x65aa",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x669d",
+      "target_offset": "0x6692",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x67db",
+      "target_offset": "0x6758",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "1",
+      "comparison_offset": "0x67fa",
+      "target_offset": "0x68bb",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "2",
+      "comparison_offset": "0x6819",
+      "target_offset": "0x68fe",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "3",
+      "comparison_offset": "0x6838",
+      "target_offset": "0x6946",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "4",
+      "comparison_offset": "0x6857",
+      "target_offset": "0x69e1",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "NICK4LIFE",
+      "comparison_offset": "0x6876",
+      "target_offset": "0x6c7a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "5",
+      "comparison_offset": "0x6895",
+      "target_offset": "0x0c8a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x68eb",
+      "target_offset": "0x68e0",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6933",
+      "target_offset": "0x6928",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6ad0",
+      "target_offset": "0x69e6",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "D",
+      "comparison_offset": "0x6aef",
+      "target_offset": "0x6b72",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "d",
+      "comparison_offset": "0x6b0e",
+      "target_offset": "0x6b72",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "N",
+      "comparison_offset": "0x6b2d",
+      "target_offset": "0x6be8",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "n",
+      "comparison_offset": "0x6b4c",
+      "target_offset": "0x6be8",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6caf",
+      "target_offset": "0x6ca4",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "",
+      "comparison_offset": "0x6da0",
+      "target_offset": "0x6d0c",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "D",
+      "comparison_offset": "0x6dbf",
+      "target_offset": "0x0c8a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "d",
+      "comparison_offset": "0x6dde",
+      "target_offset": "0x0c8a",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "N",
+      "comparison_offset": "0x6dfd",
+      "target_offset": "0x65cd",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    },
+    {
+      "text": "n",
+      "comparison_offset": "0x6e1c",
+      "target_offset": "0x65cd",
+      "kind": "dialog_password_format_or_runtime_comparison"
+    }
+  ],
+  "accounting": {
+    "scene_command_comparisons": 187,
+    "non_scene_comparisons": 122,
+    "total": 309
+  },
+  "progression": {
+    "model": "knowledge_gated",
+    "persistent_state_variables": [],
+    "knowledge_chain": [
+      {
+        "value": "19799",
+        "learned_at": "container:ISPITAJ PATIKU",
+        "used_at": "park:POGLEDAJ ISPOD KLUPE"
+      },
+      {
+        "value": "DACETEMIKIWONAMAMAKA",
+        "learned_at": "park:POGLEDAJ ISPOD KLUPE:19799",
+        "used_at": "cafe_exterior:UDJI U CAFE:choice_2"
+      }
+    ],
+    "ending_trigger": "toilet:ISPITAJ SOLJU",
+    "ending_art": [
+      "KR1.DAT",
+      "KR2.DAT",
+      "KR3.DAT",
+      "KR4.DAT",
+      "KR5.DAT",
+      "credits/01-credits.png",
+      "credits/02-created-by.png",
+      "credits/03-programmed-by.png",
+      "credits/04-scenario-by.png",
+      "credits/05-graphics-by.png",
+      "credits/06-names.png",
+      "credits/07-thanks.png"
+    ],
+    "game_over_art": "GOVER.DAT",
+    "note": "The executable checks knowledge directly and does not gate passwords with inventory flags."
+  }
+}

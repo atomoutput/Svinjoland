@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#008080">
+  <meta http-equiv="refresh" content="0; url=./rewrite/web/">
+  <title>Svinjoland — kompletna trilogija</title>
+  <style>
+    html { color-scheme: light; background: #008080; font-family: Tahoma, Arial, sans-serif; }
+    body { display: grid; min-height: 100vh; margin: 0; place-items: center; }
+    main { width: min(32rem, calc(100% - 3rem)); border: 2px outset #dfdfdf; background: #c0c0c0; padding: 1rem; color: #000; }
+    h1 { margin: 0 0 .75rem; font-size: 1.25rem; }
+    a { display: inline-block; border: 2px outset #fff; background: #c0c0c0; padding: .4rem .8rem; color: #000; }
+  </style>
+  <script>
+    const destination = new URL("./rewrite/web/", location.href);
+    destination.search = location.search;
+    destination.hash = location.hash;
+    location.replace(destination);
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Pokretanje Svinjolanda…</h1>
+    <p>Ako se igra ne otvori automatski, pritisnite dugme.</p>
+    <a id="continue-link" href="./rewrite/web/">Pokreni trilogiju &gt;&gt;</a>
+  </main>
+  <script>
+    const link = document.querySelector("#continue-link");
+    const target = new URL(link.href);
+    target.search = location.search;
+    target.hash = location.hash;
+    link.href = target;
+  </script>
+</body>
+</html>

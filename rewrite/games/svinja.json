@@ -1,0 +1,892 @@
+{
+  "format_version": 1,
+  "game_id": "svinja",
+  "title": "Svinjoland",
+  "interaction_model": "numbered_choice",
+  "source": {
+    "original_executable": "Svinja/SVINJA.EXE",
+    "original_executable_sha256": "2bb0bf31b33da8b8f321de218c35e5e1d9b7872dbe3a74d0c29c798d463b4dc3",
+    "analyzed_image_sha256": "e4c56a3406065c824c4215dee1029d1c96f92669cefca96fa9548d364f96228f",
+    "choice_comparison_count": 33
+  },
+  "start_node": "choice_01",
+  "nodes": [
+    {
+      "id": "choice_01",
+      "art": "CHOICE_01.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x0362",
+        "0x036c",
+        "0x0376"
+      ],
+      "prompt_evidence": [
+        "ono pacov gmize oko solje. Sta ces da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Pomazi ga",
+          "target_offset": "0x0397",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "- Vidi sto je sladak - , rece ",
+            "Cim si ga dotakao odgrizao ti je ruku a onda je presao i na ostale",
+            "delove tela dok te nije izrend'o do kraja.",
+            "Zao mi je...Ali sledeci put nemoj da budes imbecil, pa da volis pacove!",
+            "                .╔═════════════════════════════════╗.",
+            "                 ║        G A M E   O V E R        ║ ",
+            "                .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Uzmi nozekanju i zakolji ga",
+          "target_offset": "0x05c0",
+          "outcome": "continue",
+          "narrative": [
+            "------------------------------------------------------------------",
+            "Uzeo si jednu finu nozekanju i otfikario mu glavu jednim brzim",
+            "i jebitacnim potezom. Krv je sikljala na sve strane, a tebi to",
+            "nije bilo bitno, jer si navikao da ti stan bude prvljav i smrdljiv.",
+            "Elem... Posto ti se nesto prijelo odlucio si da odes da kupis nesto",
+            "da gricnes. Ulazis u lift i taman da izadjes napolje, a ono tvoj",
+            "komsija te ceka sa bejzbolkom. Treba da mu vratis neke porno casopise"
+          ],
+          "next_node": "choice_02",
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Izadji iz WC-a",
+          "target_offset": "0x04ac",
+          "outcome": "game_over",
+          "narrative": [
+            "-------------------------------------------------------------------",
+            "- Ma ko ga jebe... - , rece ",
+            "Cim si se okrenuo zaskocio te je i prilepio ti se na glavu i poceo",
+            "da ti sisa krv iz mozga. Ti si se drao i umirao u bolu, ali jebi ga...",
+            "Niko te nije cuo, a kada su komsije skontale (posle 9 sati) da si",
+            "mrtav tada je bilo kasno. Sta ces, sledeci put nemoj da budes pesko...",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_02",
+      "art": "CHOICE_02.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x06f1",
+        "0x06fb",
+        "0x0705"
+      ],
+      "prompt_evidence": [
+        "koje si mu uzeo pre nekoliko dana. Sta ces da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Nabodi ga u glavu",
+          "target_offset": "0x0726",
+          "outcome": "game_over",
+          "narrative": [
+            "--------------------------------------------------------",
+            "- Sta je, bre picko jedna..., rece ",
+            "I taman si krenuo da ga udaris, a on ti je zavrnuo ruku",
+            "(zato sto je bio debela svinja i imao je 120kg.) i odveo",
+            "te je ispod stepenista (gde inace kenja) i sa onom",
+            "bejzbolkom te isprebijao na smrt.",
+            "Pouka : GDE CES GOLIM RUKAMA NA BAGER",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Oteraj ga u pizdu materinu",
+          "target_offset": "0x083c",
+          "outcome": "game_over",
+          "narrative": [
+            "--------------------------------------------------------",
+            "- Mars, bre, u pizdu materinu , rece ",
+            "Kad si mu to rekao prvo ti je nalupao samare ko svinji, a",
+            "onda ti je uzeo glavu i zavalio te u ona vrata...I tako",
+            "jedno 10 puta dok nisi na mestu crk'o. Jebi ga...Sta ces...",
+            "Takav ti je SVINJOLAND. :)",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Vrati mu casopise",
+          "target_offset": "0x0948",
+          "outcome": "continue",
+          "narrative": [
+            "------------------------------------------------------------------",
+            "Brzinom svinje si se popeo do svog stana i doneo mu njegove",
+            "casopise,jer nikada nisi voleo sa njim da se petljas. Ove",
+            "casopise si mu uzeo samo zato sto je na naslovnoj strani",
+            "bila tvoja omiljena glumica : SVINJELA CMANDERSON. Onda...",
+            "otisao si do obliznje prodavnice i kupio neka sranja da pojedes",
+            "a na putu kuci si svratio do trafike da kupis novi broj GAMER-a.",
+            "Toliko si se zaneo citajuci GAMER da nisi ni video kada je pored",
+            "tebe prosao neki kamiondzija i svog te poprskao. Sta ces ovde da"
+          ],
+          "next_node": "choice_03",
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_03",
+      "art": "CHOICE_03.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x0a8b",
+        "0x0a95",
+        "0x0a9f"
+      ],
+      "prompt_evidence": [
+        "uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Reci mu MATER TI JEBEM!",
+          "target_offset": "0x0ac0",
+          "outcome": "game_over",
+          "narrative": [
+            "--------------------------------------------------------------",
+            "Jebem ti mater,bre... , rece ",
+            "Slucajno je kamiondzija to cuo i zaustavio kamion. Kada je",
+            "izasao izvadio je svoj OGROMNI srafciger i lupio te posred",
+            "labrnje. Izcurelo ti je mnogo masti...Ovaj bre, krvi iz glave",
+            "i na mestu si UMRO. Jer tako ti je to... Nikad ne potcenjuj",
+            "moc SVINJOLAND-a.",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Idi kuci i operi se",
+          "target_offset": "0x0cc6",
+          "outcome": "continue",
+          "narrative": [
+            "-----------------------------------------------------------------",
+            "Sav onako jadan i umascen vratio si kuci da se malo oribas. Jedino",
+            "sto ti je sad bilo u glavi jeste da jebes onom kamiondziji mater...",
+            "Ali, kako? Ti si jadan i glup...Sta ces... Posle kupanja (i to dobrog)",
+            "odlucio si da malo gledas televiziju. Posle nekog vremena neko ti je",
+            "zazvonio na vrata. Hmm... Kasno je : 23:15h. Ko bi to mogao da bude?",
+            "govorio je "
+          ],
+          "next_node": "choice_04",
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Pjuni mu na kamion",
+          "target_offset": "0x0bcc",
+          "outcome": "game_over",
+          "narrative": [
+            "-------------------------------------------------------------",
+            "Zaslajmario si mu DOBRO kamion i on je naglo prikocio. Kada je",
+            "izasao uz'o ti je tu tvoju jadnu malu glavu i jedno 20 puta",
+            "je udarao o banderu (dok se nije iskrivila,...Mislim bandera) i",
+            "kao sto to obicno biva ti si na mestu CRK'O.",
+            "Pouka : Nikad se ne zajebavaj sa kamiondzijama",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_04",
+      "art": "CHOICE_04.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x0e09",
+        "0x0e13",
+        "0x0e1d"
+      ],
+      "prompt_evidence": [
+        " u sebi. Sta ces da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Nemoj da otvoris",
+          "target_offset": "0x0e3e",
+          "outcome": "game_over",
+          "narrative": [
+            "---------------------------------------------------------------------",
+            "Nisi zeleo da otvoris vrata, jer si mislio da on (koji je ispred",
+            "vrata) ce brzo otici. Ali... Bio ti je pojacan jako televizor tako",
+            "da je on to cuo i od nervoze razvalio vrata... Poceo je da te tuce,",
+            "a ko je to bio...? Imas sam da saznas. Tuko te je cime je stigao...",
+            "Od pegle pa do oklagije, pa sve do satare koja ti je bila u sudoperi.",
+            "Samo sto je satara bila fatalna za tebe i ti si na mestu CRK'O. Jebi",
+            "ga... Sledeci put nemoj da zajebavas ovaj POSTE narod.",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Otvori vrata",
+          "target_offset": "0x103c",
+          "outcome": "continue",
+          "narrative": [
+            "-------------------------------------------------------------------",
+            "Polako, dok su ti drhtale ruke, priblizavao si se vratima da vidis",
+            "ko bi mogao sad da bude u ovo doba.Polako si otkljucao a ono....Onaj",
+            "tvoj dosadni debeli komsija. Pitao te je da li mozes da mu das malo",
+            "secera jer mu je nestalo. Ti si rekao: - Dddobro, nnema probblema -",
+            "On je rekao OK i otisao. Sav si se tresao jer nisi znao sta te je",
+            "snaslo. Odlucio si da legnes na spavanje i da docekas novi dan...",
+            "Pritisni bilo koje dugme da odes u CHAPTER 2!!!",
+            "Chapter 2",
+            "--------------------------------------------------------------------",
+            "Posle uzbudljive noci, probudio si se nesto ranije. 9:40h . Cim si",
+            "se probudio otisao si u WC da se olaksas. Ali, ovog puta nije bilo",
+            "onog jadnog pacova...Samo njegovi ostaci. Kada si izasao iz Weselog",
+            "Centra (WC), proverio si da li ti je nesto stiglo od poste, a onda",
+            "si izasao napolje. Kada si krenuo prema prodavnici video si neku",
+            "staru bakutanerku kako prelazi ulicu, ali nikako ne moze...Stalno"
+          ],
+          "next_node": "choice_05",
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Udri glavom o zid",
+          "target_offset": "0x0f42",
+          "outcome": "game_over",
+          "narrative": [
+            "-----------------------------------------------------------------",
+            "Nisi znao sta ces pa si od debilnosti poceo da udaras glavom o",
+            "zid dok nije naprsao totalno... Glava ti je sva bila umascena",
+            "od krvi, ali ti (posto si IMBECIL) si samo vikao od BOLOVA",
+            "jer si znao da ces da umres u roku od neke 2-3 sekunde. I...",
+            "Umro si u bolu jer si k'o debil udar'o glavom o zid jer nisi",
+            "znao sta da radis...... Sledeci but nemoj da budes BAMBUS...",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_05",
+      "art": "CHOICE_05.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x126a",
+        "0x1274",
+        "0x127e"
+      ],
+      "prompt_evidence": [
+        "se vraca na trotoar. Sta ces sada da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Pomozi bakici da predje",
+          "target_offset": "0x14b0",
+          "outcome": "continue",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Bio si dobra slihtara i pomogao si dobroj maloj bakutanerki da predje",
+            "ulicu. A ona ti je za uzvrat dala kilo kobasica. Nastavio si dalje",
+            "i dosao do prodavnice. Usao si unutra i trazio jedan 'lebac i jogurt.",
+            "Platio si to i kada si izlazio iz prodavnice slucajno si laktom"
+          ],
+          "next_node": "choice_06",
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Nemoj da joj pomognes",
+          "target_offset": "0x129f",
+          "outcome": "game_over",
+          "narrative": [
+            "--------------------------------------------------------------------",
+            "- Ma ko je jebe - , rece ",
+            "I dok si prelazio ulicu slucajno si zapeo za trotoar i pao na neki",
+            "izlog i sve polomio. Zatim je izasao vlasnik i popizdeo zbog toga.",
+            "Posto je i ovako bio nervni bolesnik, doneo je sataru iz radnje i",
+            "odsekao ti glavu jednim finim i masnim potezom. Krv je sikljala",
+            "na sve strane a ti nisi ni znao sta te je snaslo... Sorry :(",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Bole te kurac za nju",
+          "target_offset": "0x13ac",
+          "outcome": "game_over",
+          "narrative": [
+            "---------------------------------------------------------------------",
+            "Bakutanerka te nije zanimala tako da si nastavio da prelazis ulicu.",
+            "Ali, nisi video istog onog kamiondziju koji te je juce poprskao.",
+            "Isao je jedno 80 na sat i zakucao se u tebe... To jest, bolje receno",
+            "samo je nastavio da ide, a ti si se raspao u 10 delova i odleteo si",
+            "jedno 20 metara uzduz i popreko. Ali ovo ima i svoju dobru stranu.",
+            "Postao si CAK i popularan jer ti je izasla citulja u najprodavanijim",
+            "novinama u zemlji : SVINJOLAND TIMES. Jebi ga... Tako ti je to...",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_06",
+      "art": "CHOICE_06.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x15cf",
+        "0x15d9",
+        "0x15e3"
+      ],
+      "prompt_evidence": [
+        "udario neku zenu. Sta ces da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Da joj kilo kobasica",
+          "target_offset": "0x1802",
+          "outcome": "continue",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "- Jao, izvinite...Evo vam ovo kilo kobasica pa da se uzdravlje",
+            "najedete... - , rece ",
+            ". Zena je to (na svu srecu) prihvatila",
+            "i rekla da ti se to vise nikad ne ponovi inace ima neko da strada.",
+            "Ti si joj obecao da se vise nikad nece ponoviti i krenuo si kuci. Kada",
+            "si otkljucavao vrata, neko te je uhvatio za rame i rekao : - EVO TI",
+            "OVAJ TVOJ SECER. HVALA - , rece DEBELI. Ne da si se usr'o nego ne zna",
+            "se. Usao si u stan i bacio si negde secer u pizdu materinu. E sada..."
+          ],
+          "next_node": "choice_07",
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Oteraj je u pizdu materinu",
+          "target_offset": "0x1604",
+          "outcome": "game_over",
+          "narrative": [
+            "---------------------------------------------------------------------",
+            " - Mars, bre, u pizdu materinu, cobanko jedna... - , rece ",
+            "Kada si jos to rekao lupila te je onom torbom posred cela i ti si se",
+            "prosuo na kolica za jabukama. Steta je bila ogromna a kada je vlasnik",
+            "dosao, pozvao je policiju i oni su resili ostatak stvari. Posto si ti",
+            "bio glup i jadan, zakljucali su te u samicu 5 dana bez hrane i vode.",
+            "Posle 4 dana ti si VEC bio mrtav... Takav ti je sinko SVINJOLAND!!!",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Udari je jos jednom i bezi",
+          "target_offset": "0x1710",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Udario si je jos jednom po labrnji (ali ovaj put pesnicom) i poceo",
+            "da bezis. Nazalost, zena je brzo pozvala obezbedjenje i oni su te",
+            "stigli dok si rek'o HOPOKATEPETL. Onda su te na sred ulice tukli i",
+            "ugnjetavali dok ti nisu sve bale iz usta iscurele. Zatim su te",
+            "odveli u neku mracnu ulicu i ostavili te tu da trunes.....",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_07",
+      "art": "CHOICE_07.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x194e",
+        "0x1958",
+        "0x1962"
+      ],
+      "prompt_evidence": [
+        "Sati je 12:30h. Sta ces da radis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Idi napolje da se prosetas",
+          "target_offset": "0x1983",
+          "outcome": "game_over",
+          "narrative": [
+            "---------------------------------------------------------------------",
+            "Izasao si iz svoje zgrade i otisao da se prosetas malo ulicom. Posle",
+            "nekih 15 minuta, presrela su te dvojca divljaka i htela da ti uzmu",
+            "pare. Ti im po obicaju nista nisi dao. Oni su se iznervirali i odveli",
+            "te u neku mracnu ulicu i do smrti tukli. Onda su ti uzeli sve pare,",
+            "i ostala sranja sto su ti bila po dzepovima. Bolje da si bezao...",
+            "Mozda bi i preziveo ali ovako si MRTAV... ",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Popravi RADIO",
+          "target_offset": "0x1a7e",
+          "outcome": "game_over",
+          "narrative": [
+            "---------------------------------------------------------------------",
+            "Uzeo si srafciger i jos neki alat i odlucio da popravis radio, jer",
+            "te je nerviralo da ga gledas pokvarenog, a i mrzelo te da pozoves",
+            "majstora. Posle nekih 20 minuta napornog rada slucajno si nesto",
+            "sjeb'o i radio ti je eksplodirao u facu. Drao si se od bolova",
+            "ali cak ni komsije te nisu cule tako da si UMRO u bolu.......",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Surfuj Internetom",
+          "target_offset": "0x1b70",
+          "outcome": "continue",
+          "narrative": [
+            "-------------------------------------------------------------------",
+            "Ukljucio si kompjuter i prikacio si se na tvoj omiljeni provajder",
+            "koji se zove : SVINJOLAND Net. Potrosio si jedno 8-9 sati gledajuci",
+            "slike od SVINJELE CMANDERSON. Neke si snimio na disk, a neke nisi.",
+            "Uglavnom bilo je lepo jer je veza bila super. I tako si se ti zezao",
+            "do jedno 21:00h. Jos se ti ne bi skinuo ali veza je pukla a nije ti",
+            "uspeo RECONNECT, jer je veza bila do jaja zauzeta. Sta ces sada da"
+          ],
+          "next_node": "choice_08",
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_08",
+      "art": "CHOICE_08.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x1ca1",
+        "0x1cab",
+        "0x1cb5"
+      ],
+      "prompt_evidence": [
+        "radis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Idi na spavanje",
+          "target_offset": "0x1eb8",
+          "outcome": "continue",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Posto je bilo kasno, a i bio si umoran, odlucio si da odes na spavanje",
+            "i dobro se odmoris za sutrasnji dan. Iskljucio si kompjuter, jer si se",
+            "na vreme setio da te nesto monitor zajebava i da moze svakog casa da",
+            "eskplodira. Otisao si u Weseli Centar (WC), malo da se olaksas i onda",
+            "si otisao da knjavas. Ali, pre toga prvi put te nije mrzelo da ocistis",
+            "ona sranja koja su ostala od pacova. Mnogo je smrdelo pa te je to ",
+            "nerviralo. Sve si to lepo zavrsio i otisao na knjavanje... ZZZZzzzzzzz",
+            "Pritisni bilo koje dugme za CHAPTER 3 (The Last Chapter) - Hvala bogu :)",
+            "Chapter 3 (The Last Chapter)",
+            "------------------------------------------------------------------------",
+            "Probudio si se po prvi put odmoran i nasmejan a ni sam nisi znao zasto.",
+            "Po obicaju otisao si u WC i malo se iskenjao a onda si cuo da ti neko",
+            "zvoni na vrata. Otvorio si vrata i video postara sa kovertom. Uzeo si",
+            "kovertu i postar je otisao. Ovo je prvi put u jedno 5 godina neko da",
+            "ti pise pa tako da si bio toliko uzbudjen da si odmah pocepao kovertu",
+            "i izvadio papir i procitao ga. Verovao ili ne (ali to u ovakvim,ludim",
+            "i bolesnim igricama biva) tvoj pokojni ujka Sima ti je ostavio je",
+            "1.000.000$ na svom racunu u SVINJOLAND Banci. Poceo si da balavis"
+          ],
+          "next_node": "choice_09",
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Razjebi monitor",
+          "target_offset": "0x1cd6",
+          "outcome": "game_over",
+          "narrative": [
+            "-----------------------------------------------------------------------",
+            "Posto si se dobro iznervirao uzeo si cekic i poceo da udaras monitor.",
+            "Toliko si se izivljavao da je monitor eksplodirao i ubio te na mestu.",
+            "Monitor je eskplodirao u milion delova, a ti si onako sav jadan,polako",
+            "ali sigurno umirao. Jebi ga... Tako ti je to kada se igras sa monitorom!",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Opet idi na Internet",
+          "target_offset": "0x1dbe",
+          "outcome": "game_over",
+          "narrative": [
+            "---------------------------------------------------------------------",
+            "Pokusao si opet da odes na Internet ali ti nije uspelo. Posto ti je",
+            "bio dugo ukljucen kompjuter zaboravio si da ti je monitor jadan i da",
+            "moze da eskplodira. E, pa bas se to i desilo (verovao ili ne). Prsn'o",
+            "ti je u lice i ti si poceo da se deres od bolova i polako si umirao.",
+            "Znao si da ti je kraj blizu tako da si sebi olaksao i skocio kroz",
+            "prozor... Ali zatvoren :) .......",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_09",
+      "art": "CHOICE_09.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x2146",
+        "0x2150",
+        "0x215a"
+      ],
+      "prompt_evidence": [
+        "od srece. Sta ces da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Razglasi vest svima",
+          "target_offset": "0x217b",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Od silne srece si razglasio komsijama (a i ostalima) da si dobio BIG",
+            "nasledstvo. Oni su bili iznenadjeni jer su znali da si uvek bio ubog",
+            "i jadan a od jedanput si postao milioner. Zato sto su oni bila djubrad",
+            "i to ljubomorna, tebe su odveli u podrum i isprebijali te sa gabor",
+            "motkom dok nisi poceo da balavis od bolova. Naravno, kada su zavrsili,",
+            "ostavili su te tu da trunes....",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Idi u banku",
+          "target_offset": "0x237a",
+          "outcome": "continue",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Sav srecan i radostan otisao si u SVINJOLAND banku. Obukao si se i",
+            "izasao iz stana. Usao si u lift i taman da izadjes napolje a ono opet",
+            "onaj tvoj debeli i dosadni komsija. Trazio ti je 5 dinara da mu das",
+            "jer mu treba za 'lebac i mleko. Krijuci papir od ujaka izvadio si 10",
+            "dinara i rekao mu da zadrzi sve... On te je onako bolesno gledao,jer",
+            "je navikao da budes stekara. Samo je uzeo pare i otisao u prodavnicu."
+          ],
+          "next_node": "choice_10",
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Pojedi papir od srece",
+          "target_offset": "0x2276",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Toliko si bio srecan da nisi ni primetio da si pojeo sav papir koji",
+            "ti je znacio MNOGO. Tek kada si se malo osvestio od imbecilnosti tj.",
+            "srece, shvatio si da si pojeo papir. Posto si bio sada obogaljen i",
+            "jadan i MNOGO iznerviran skocio si kroz zatvoren prozor. Lepo si",
+            "leteo dok nisi sleteo. A kada si sleteo razbio si se na jedno 5 delova",
+            "i poceo je da ti curi mozak,creva i ostala govna iz tvog tela... Zato,",
+            "sledeci put nemoj da budes IMBECIL...",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_10",
+      "art": "CHOICE_10.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x24b4",
+        "0x24be",
+        "0x24c8"
+      ],
+      "prompt_evidence": [
+        "Sta ces sada da uradis?"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Sacekaj autobus za banku",
+          "target_offset": "0x24e9",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Sacekao si autobus i usao u njega. Prvo sto si primetio bili su neki",
+            "manijaci koji su duvali kod zadnjih sedista. Nije bilo mesta nigde",
+            "drugde tako da si morao da sednes blizu njih. Oni su ti onako bolesno",
+            "prisli i rekli ti da se pomeris. Ali ti si sanjario sta ces sve da",
+            "uradis sa milion dolara tako da ih nisi cuo,bez obzira sto su oni",
+            "to rekli jos 2 puta, a kada im je do pizdelo izveli su te iz autobusa",
+            "i na sred ulice su poceli da te makljaju dok nisi crk'o... Jebi ga...",
+            "Bolje ti je bilo da si stojao...",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Idi peske do banke",
+          "target_offset": "0x25f6",
+          "outcome": "game_over",
+          "narrative": [
+            "-----------------------------------------------------------------------",
+            "Odlucio si da ides peske do banke. Isao si dok se nisi umorio a onda",
+            "si seo na neku ojadjenu klupu malo da se odmoris. Uzdisao si ko debil,",
+            "ali trg'o si se kada si video da dvojca pankera iskacu iz zbunja. Onda",
+            "te je jedan uhvatio za vrat i pitao jer imas pare. Ti si mu onako jadno",
+            "rekao da nemas. Ali fora je u tome sto su ti oni slucajno nasli 50 para",
+            "u dzepu i zbog toga sto si ih lagao odveli su te u neku sporednu ulicu",
+            "i tukli te i ugnjetavali dok ti nije sva mast iz usta iscurela...",
+            "Tako ti je to kada hoces da se odmaras......",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 3,
+          "label": "Idi preko parka do banke",
+          "target_offset": "0x2702",
+          "outcome": "continue",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "Odlucio si malo da se prosetas parkom,jer si znao da tamo huligani i",
+            "ostala bagra nikad ne svracaju (bar ne u SVINJOLAND-u). Lepo si se",
+            "prosetao i dosao do banke. Zastao si na jedno minut i uzivao si u",
+            "onom nasledstvu sto si dobio samo si ga gledao i balavio nad njim.",
+            "Dok si prelazio ulicu malo je falilo da te udare kola.Nego, dosao si"
+          ],
+          "next_node": "choice_11",
+          "sequence_art": []
+        }
+      ]
+    },
+    {
+      "id": "choice_11",
+      "art": "CHOICE_11.DAT",
+      "art_provenance": "reconstructed_from_executable_text_not_present_in_original_game",
+      "comparison_offsets": [
+        "0x282a",
+        "0x2834",
+        "0x283e"
+      ],
+      "prompt_evidence": [
+        "ispred banke i cuvar te je pitao gde ides, a ti si mu odgovorio:"
+      ],
+      "options": [
+        {
+          "value": 1,
+          "label": "Sta te bole kurac",
+          "target_offset": "0x285f",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            " - Sta te bole kurac,svinjo nijedna - , rece ",
+            "Kad si mu to rekao izvadio je onaj (elektricni) pendrek i poceo da",
+            "te bije na sred banke. Kada je doslo ostalo obezbedjenje ovaj im je",
+            "rekao sta je bilo a tebe su odveli u stanicu. Tukli su te u stanici",
+            "i izivljavali se k'o po svinjama. Kada su te izbacili napolje samo ti",
+            "je mast curela iz usta, i vec si bio mrtav........",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        },
+        {
+          "value": 2,
+          "label": "Da unovcim cek",
+          "target_offset": "0x2a9c",
+          "outcome": "ending",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            "- Ja bih da unovcim cek - , rece ",
+            "Cuvar te je uveo u banku i pokazao na kom salteru treba da predas cek.",
+            "Dok si cekao u redu pomislio si da je mozda na salteru neka dobra riba",
+            "i cim cuje da si milioner odmah ima da se napali. I kada si ti dosao",
+            "na red bila je neka brkata i debela salterka. Samo si joj dao cek i",
+            "i gledao je izbezumljeno... Ona ti je posle nekoliko sekundi dala",
+            "kofer sa milion dolara. Sav si bio srecan, jer ovako ti se nesto nije",
+            "desilo otkad si se rodio. Pohitao si kuci i odmah si uzeo telefon i",
+            "odmah si poceo da se izivljavas. Narucivao si novi kompjuter,radio",
+            "(koji te je nervirao), frizider, cak si i uzeo neku sisatu dobru",
+            "spremacicu. Jednostavno ovo ti je bio srecan dan......",
+            "Pritisni bilo koje dugme da vidis EPILOG!",
+            "* EPILOG *",
+            "Rezervisao si hotel da Havajima i poveo si spremacicu sa sobom.Cim je",
+            "dosla kod tebe malo ste pricali a onda ste se zestoko pojebali.Kupio",
+            "si i nova kola (Lamborghini Diablo). Dobro si se proveo na letovanju",
+            "(jer ti je bilo prvo) a za zimovanje si odlucio da ces da malo skoknes",
+            "do Alpa na skijanje. SVINJOLAND ti se sada cinio totalno kao drugi",
+            "dan, i sada su svi hteli da ti budu prijatelji, a onaj tvoj komsija",
+            "(jeste, debeli) ti je obecao da ti vise nece dosadjivati. Sve u svemu",
+            "bilo je COOL. Nadam se da se i tebi svideo SVINJOLAND....... See ya!",
+            "I ziveo si srecno i dugovecno (osim ako te neko nije presreo na ulici",
+            "ili ako te kamion nije udario ili nesto drugo) ... :)",
+            "Thanx for izivljavanje, ",
+            " i ne zaboravi ono GLAVNO pravilo:",
+            "MAY THE SVINJA BE WITH YOU!",
+            "Danas je ",
+            " i nadam se da si uzivao igrajuci ovu bolesnu igru.",
+            "See ya!!! I ne zaboravi da svima razglasis za http://members.xoom.com/M_Arnaut !",
+            "Pritisni bilo koje dugme za kraj....... :)"
+          ],
+          "next_node": null,
+          "sequence_art": [
+            "EPILOG.DAT"
+          ]
+        },
+        {
+          "value": 3,
+          "label": "Da ti jebem kevu u pizdu",
+          "target_offset": "0x296c",
+          "outcome": "game_over",
+          "narrative": [
+            "----------------------------------------------------------------------",
+            " - Da ti malo jebem kevu u pizdu - , rece ",
+            "Cim je to cuo izvadio je tonfu i poceo da te bije i bije dok su te",
+            "ljudi iz cele banke gledali. A bilo je i onih imbecila koji su se",
+            "smejali. Ali cim je doslo obezbedjenje odveli su te u stanicu i dobro",
+            "te pretukli, a posto si ti bio izgubljen (i ovako i onako) , odlucili",
+            "su da te puste,ali dok si prelazio ulicu zalepio te je isti onaj",
+            "kamiondzija koji te je pre neki dan poprskao.I sta jos da se kaze...",
+            "Razleteo si se u 10 delova... Mozak tamo, ruka ovamo, noge na jednu",
+            "stranu a jetra i ostala sranja na drugu. Tako ti je to kada se zezas",
+            "sa ORGANI VLASTI...........",
+            "              .╔═════════════════════════════════╗.",
+            "               ║        G A M E   O V E R        ║ ",
+            "              .╚═════════════════════════════════╝.",
+            "Pritisni bilo koje dugme za kraj"
+          ],
+          "next_node": null,
+          "sequence_art": []
+        }
+      ]
+    }
+  ],
+  "visual_reconstruction": {
+    "status": "new_art_not_present_in_original_game",
+    "format": "80x25 CP437 VGA text buffer",
+    "basis": "recovered Serbian choice prompts and continuation narratives",
+    "concept_source": "analysis/concepts/svinja1-scene-concepts.png"
+  },
+  "accounting": {
+    "nodes": 11,
+    "options": 33,
+    "game_over_options": 22,
+    "continuing_options": 10,
+    "ending_options": 1
+  }
+}

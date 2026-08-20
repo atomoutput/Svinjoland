@@ -1,0 +1,23 @@
+# Original executables and unpacked binaries are preservation inputs, not web files.
+/Svinja/
+/Svinja2/
+/Svinja3/
+/archive_original/
+/analysis/unpacked/
+
+# Large reverse-engineering intermediates are reproducible and not needed by Pages.
+/analysis/*.asm
+/analysis/*.json
+/analysis/assets/**/*.DAT
+/analysis/assets/**/*.ansi
+/analysis/assets/**/*.txt
+/analysis/assets/**/contact-sheet.png
+/analysis/assets/**/manifest.json
+/analysis/assets/**/*.ico
+
+# Generated deployment and local tooling output.
+/dist-pages/
+/.pages-build.*
+__pycache__/
+*.py[cod]
+*.log

@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "games": [
+    {
+      "id": "svinja",
+      "interaction_model": "numbered_choice",
+      "file": "svinja.json",
+      "content_sha256": "84b1ded4e094810dddb9f67a297a67f502787ea3cb6a252a76e5f99cb118c369"
+    },
+    {
+      "id": "svinja2",
+      "interaction_model": "command_parser",
+      "file": "svinja2.json",
+      "content_sha256": "f7c376a5cbdb67901fa8314de000c6faa214313db76e4dcc42636a289708e5a3"
+    },
+    {
+      "id": "svinja3",
+      "interaction_model": "command_parser",
+      "file": "svinja3.json",
+      "content_sha256": "e6cb0b8f4436adbe465b5276f8978e8ae66e681094ac5638e5396e6609560d54"
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "problems": []
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000080">
+  <title>404 — Svinjoland</title>
+  <style>
+    html { background: #000080; color: #fff; font-family: "Courier New", monospace; }
+    body { display: grid; min-height: 100vh; margin: 0; place-items: center; }
+    main { width: min(42rem, calc(100% - 3rem)); }
+    h1 { display: inline-block; margin: 0 0 1rem; background: #c0c0c0; color: #000080; padding: .1rem .5rem; font-size: 1rem; }
+    a { color: #fff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>SVINJOLAND</h1>
+    <p>Greška 404: tražena lokacija ne postoji.</p>
+    <p><a id="home-link" href="./rewrite/web/">Povratak u igru</a></p>
+  </main>
+  <script>
+    const pathParts = location.pathname.split("/").filter(Boolean);
+    const projectBase = location.hostname.endsWith(".github.io") && pathParts.length
+      ? `/${pathParts[0]}/`
+      : "/";
+    document.querySelector("#home-link").href = `${projectBase}rewrite/web/`;
+  </script>
+</body>
+</html>
