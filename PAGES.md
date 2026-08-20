@@ -11,10 +11,10 @@ drugih build zavisnosti.
 4. Otvorite **Actions** i sačekajte workflow **Objavi na GitHub Pages**. Možete
    ga pokrenuti i ručno preko **Run workflow**.
 
-Sajt će biti dostupan na adresi:
+Javni sajt ovog repozitorijuma dostupan je na adresi:
 
 ```text
-https://KORISNIK.github.io/IME-REPOZITORIJUMA/
+https://atomoutput.github.io/Svinjoland/
 ```
 
 Root stranica automatski otvara igru. Direktan izbor igre radi i preko upita,

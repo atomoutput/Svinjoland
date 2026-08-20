@@ -3,6 +3,8 @@
 Igriva, statička veb-rekonstrukcija tri originalne DOS avanture, sa srpskim
 tekstom i interfejsom u stilu kasnih devedesetih i ranih dvehiljaditih.
 
+**Igrajte u browseru:** <https://atomoutput.github.io/Svinjoland/>
+
 ## Pokretanje lokalno
 
 Iz korena projekta pokrenite:
